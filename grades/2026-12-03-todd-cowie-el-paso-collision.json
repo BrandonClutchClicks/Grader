@@ -1,0 +1,175 @@
+{
+  "rep": "Todd Cowie",
+  "owner": "Jorge (Fathom's title says Jorge Mosquera). Sole decision maker (\"No,\" 00:42). Had not watched the video beforehand (\"No, sir,\" 00:24); it was played on the call. Customers are \"more military than Latino\" (14:45) and about 80% returning or referred (\"new customers from not recommended, it will be around 20%,\" 26:05). His son does the social posts (22:15). Fathom's speaker labels are wrong through much of the call; every line here is attributed by content. The setter's handoff note was not available for this grade.",
+  "shop": "El Paso Collision, El Paso, TX. Body shop. No website (\"I don't have a website,\" 07:58). 142 Google reviews (read off the listing by Todd, 15:03). Average invoice \"Like 5,000 to 8,000\" (13:35). Misses \"Like 5%\" of calls (13:28) on roughly 10 calls a day. Shop software is CCC (16:04). Last touched the listing \"one year or two years\" ago (20:00): photos uploaded, services not listed individually, his own description, socials linked with the last post from May 2024. Nearby area he named: Eastside (29:50).",
+  "date": "2026-12-03",
+  "closed": false,
+  "outcome": "Not paid on the call. Verbal yes to the quarterly special at $1,141 (35:22 \"Okay, so how can we start?\" and 35:30 \"do it for tomorrow\"). He did not have his card (\"I leave the business card on the office,\" 36:30); the checkout link was sent on the call, and Todd calls him tomorrow, December 4, at 10 if it isn't paid tonight. Owner said 3 of 6 problems.",
+  "flag": "Recording note: no card number was read. Jorge's billing email and zip code were said aloud at 35:40 to 35:50. Trim those before anyone else hears this call.",
+  "why": "By the end, Jorge had said yes but had never said what his Google listing produces for him today. He asked for traffic three times (11:18, 17:55, 25:00) and was told people already find him; he was never asked the one question that makes him say it himself, with his 142 reviews as the proof. And the yes ended on a card he didn't have: the checkout link he asked for at 36:08 came after \"Where's your card at, man?\"",
+  "three": [
+    {
+      "happened": "**36:08** \"I don't have it right now with me. Can you send me a link and I can fill it out?\" He had already said yes (**35:22** \"Okay, so how can we start?\" **35:30** \"do it for tomorrow\"). You had asked \"Name on the card\" (35:56) and \"Card number\" (36:06), then \"Where's your card at, man?... Well, where's the office? I thought you'd drive to your office... Oh, Jesus\" (36:12 to 36:22). The link went out at 38:04 with \"look for the GMB Optimization and just add that on so that it becomes 1141\" (36:54), and his own \"tomorrow at 9\" (37:27) became a call at 10 to \"confirm everything.\"",
+      "say": "**Acknowledge (Brandon's line M):** the checkout link, sent the moment he asks for it. Never a card number aloud, and never a question about where his card is.\n**Lock the time (Script, Stage 5):** \"When would you be available for the onboarding call tomorrow, in the morning or the evening?\"\n**Then the total, once (Q&A, \"Explain the special again\"):** \"So today is $891 plus $250, $1,141, and then $297 a month starting month four.\"",
+      "why": "He had already bought; the only thing between the yes and the money was a link, and his own \"tomorrow at 9\" was an onboarding time waiting to be booked, not a payment chase."
+    },
+    {
+      "happened": "**11:18** \"So you put the website and then how... How are you going to do to people come see my... your website?\" Then **17:55** \"The only question I... I would like more traffic coming by,\" and **25:00** \"is there any way that you can make some posts on Facebook, on Instagram?\" You said \"people are looking for you already... they go on Google. Do you agree?\" (11:37), \"Exactly... If you ran ads today, you would be lighting money on fire\" (18:05 to 18:14), and first gear in your own words at 24:17, after the listing findings. He was never asked what his listing produces, and his 142 reviews were never used as the answer.",
+      "say": "**Probe (Brandon's line E):** \"Do you know how much traffic you're getting from your Google listing? Or how many calls it's actually producing for you?\" Stop. He won't know.\n**Acknowledge (Brandon's line E):** say the review count out loud. 142 reviews. A shop with that many reviews is already getting traffic to its listing. He's just not doing everything in his power to capture it.\n**Educate (Script, 3B, first gear):** \"Most operators we work with, the first thing they think about when bringing new business into their shop is they think they have to run paid ads. However, that's like going from second gear to fourth gear without starting at first gear. First gear is utilizing the freest and most valuable asset you have to your business, which is your Google My Business listing, and implementing a system in place to really maximize capturing the traffic from it and/or anywhere else you're doing marketing whether that be social media pages, etc. Does that make sense?\" Wait for the yes.",
+      "why": "He asked for traffic three times; once he says out loud that he can't name what 142 reviews already send him, \"more traffic\" turns into \"capture what I have,\" and the $297 becomes the answer to his own question."
+    },
+    {
+      "happened": "**26:05** \"My normally customer is returning customers or recommended customers. Because if I see the traffic new customers from not recommended, it will be around 20%. But my work is word-to-word or people coming by or recommend from friends.\" You said \"Gotcha\" and offered the reactivation campaign: \"I can take your guys from a year ago and go, hey, man, come on back... 20% off... refer a friend\" (26:36). Then \"let's talk Turkey\" (27:08).",
+      "say": "**Educate (Q&A, \"I get plenty of referrals\"):** \"That's great. Referrals mean you do good work. But think about what happens when your buddy tells his neighbor about you. The first thing that neighbor does is look you up on Google before he calls. If he sees 20 reviews and the shop down the street has 200, who does he call? So your referrals are already going to Google. We just make sure that when they get there, they see hundreds of reviews and they call you, not the other guy. And a review is a referral that works while you sleep.\"\n**Probe (Q&A, same entry):** \"Let me ask you, when a referral calls and you're under a car, what happens?\"",
+      "why": "Eighty percent of his work is referrals, and every one of them looks him up and then calls him; that line ties his word-of-mouth business to the two numbers he had already given, 142 reviews and 5% missed calls, right before the price."
+    }
+  ],
+  "oneMore": "",
+  "didWell": [
+    "**13:16** \"Are you getting missed calls in your shop today?\" got \"Like 5%,\" and **13:30** \"What is your average invoice?\" got \"Like 5,000 to 8,000.\" You cut it out loud (\"a crappy day... I'll even go half,\" $2,500) and ran the math before the offer: \"if I save you one deal a month... on a $297 investment just on the missed call. That's without the website\" (15:03), then again at the close (35:09).",
+    "**19:36** \"When is the last time you did anything on your Google listing?\" got \"Oh, like one year or two years\" (20:00). Then the three findings in order with a live competitor on screen, and the close ran $297, the $500 one-time, why guys stay, the special as two things, the clip, and \"Which one would you like to get going with?\" (33:50). He answered \"Okay, so how can we start?\" (35:22)."
+  ],
+  "followUp": "Todd calls Jorge tomorrow, December 4, at 10 if the link isn't paid tonight. Open with the onboarding, not the payment: \"We get you checked out today, schedule the onboarding call for tomorrow, then your launch call 7-10 days after onboarding. Would tomorrow morning or evening work for you?\" (Q&A, \"How fast can you build it?\"). Then the total once: \"So today is $891 plus $250, $1,141, and then $297 a month starting month four\" (Q&A, \"Explain the special again\"). If he hesitates on the $1,141, the downsell (Script, Stage 6): \"No worries. We get you started with the foundation at $297 today. Here's what I'll do — I'll mark your account so you're grandfathered in at this special... Let's get you started at $297. Onboarding tomorrow — morning or evening?\"",
+  "counts": {
+    "problems": "3 of 6",
+    "beliefs": "0 of 3 (1 partly)",
+    "missed": "7"
+  },
+  "breakdownNote": "Fathom's speaker labels are wrong through much of this call; lines are attributed by content (the one sharing the screen, teaching the metrics and presenting prices is Todd; the one answering about the body shop is Jorge). The video played from 01:05 to about 07:50, and several short owner answers are run into Todd's lines in the transcript, so timestamps between 07:50 and 08:36 and some \"Yes\" answers are approximate. The setter's handoff note was not available for this grade. No card number was read; the billing email and zip code said aloud at 35:40 to 35:50 are flagged above.",
+  "stages": [
+    {
+      "stage": "1. Intro + Frame",
+      "happened": "00:24 \"Did you get a chance to watch the video we sent over?\" \"No, sir.\" 00:30 \"watch the video, have a few questions, get them answered, and if everything makes sense, get you going. Okay, fair enough?\" \"Fair enough.\" 00:40 \"Anybody else need to join us on the call? Partners, wives, psychic pets?\" \"No.\" Path set, decision maker gated. The shop was confirmed at 08:00 (\"Your El Paso Collision. This is your Google listing?\" \"Yes\"); \"is that the only shop you run\" was not asked.",
+      "fix": "**Script, Stage 1:** \"Pleasure to have you on. I know we're going to be talking about El Paso Collision. Is that the only shop you run, or do you run multiple?\""
+    },
+    {
+      "stage": "2. Video Check",
+      "happened": "Not watched beforehand. Screen shared and the video played from 01:05 to about 07:50 before any question. \"Did you get all the video?\" \"Yes.\"",
+      "fix": "No skipped step."
+    },
+    {
+      "stage": "3. Product Value & Application",
+      "happened": "His opener (07:58 \"I don't have a website\") got \"Leak number one in your bucket, right there, right?\" and then the price at 08:38: \"$297 a month, month to month, no contract, no setup fee... So that we got the price in the mind.\" No bridge, and no first gear until 24:17. The three metrics were named at 08:45 and run as a presentation: Metric 1 taught with the live back end and a body-shop text demo (09:06 to 11:05) without the no-website probe; Metric 2 asked and stopped for (13:16 to 13:52), the ticket halved and the math said before the offer (15:03); Metric 3 opened by reading 142 reviews off the listing, consistency taught, \"how are you getting reviews\" never asked, and \"Three and below... just not have them land at all\" (16:07). At 14:41 \"you have a large Latino customer base?\" got \"more military than Latino,\" and the multilingual feature was pitched anyway.",
+      "fix": "**Bridge (Script, 3B), before any feature and before any price:** \"Before I jump into that — I'm sure you're probably asking yourself, why do shops use a smart website system versus a traditional website, and how do they actually see a return on it? Is that a fair assumption, Jorge?\" Wait for the yes. Then first gear word for word, \"does that make sense,\" the yes, then: \"The reason why people pay us $297 a month and we don't do contracts it's because we track three metrics every month so you can understand your Return On Investment: leads captured from the traffic you're already getting, how many missed calls we save you, and how many reviews we help you get month over month.\" Never the price before the math (Brandon's line L)."
+    },
+    {
+      "stage": "4. GMB Upsell",
+      "happened": "Map pack explained on a live search with Empire, Denton Body and Top Shop on screen (18:51 to 19:36). 19:36 \"When is the last time you did anything on your Google listing?\" \"Oh, like one year or two years.\" 20:03 \"there is a winning formula to having a listing to help you rank up higher and higher\": said once, without \"outside of us getting you reviews on the $297,\" and never repeated. Findings in order with the competitor on screen: geotagging (20:03), services listed individually (21:06), the description (21:43), then socials with the last post from May 2024 (22:36). 24:12 \"When people search, you're going to be right up here\" is a ranking result stated as fact. The $500 arrived at 28:30 as \"the Google slash Chat GPT optimization.\"",
+      "fix": "**Educate (Brandon's line J), before any finding and more than once:** \"Well Jorge, there is a winning formula to get your listing set up the right way to increase your chances of ranking higher on the map pack, outside of us getting you reviews on our $297/month package.\" Each finding opens with \"when it comes down to the winning formula...\" and the findings close with (Script, Stage 4): \"So those are two to three things right off the bat that could increase your chances of ranking higher, outside of the reviews we help you get.\" No ranking result promised."
+    },
+    {
+      "stage": "5. Transition",
+      "happened": "The timeline and the four things came after the $297 and the $500, in answer to his 29:04 \"Do I have to start putting more photos?\" (photos, CCC database, services, service areas, 29:10) and again at 34:21 (\"five days to seven days\"). \"Morning or evening\" was never asked; his \"tomorrow at 9\" (37:27) became a payment call at 10.",
+      "fix": "**Script, Stage 5, before the price:** \"So it takes around 7 to 10 days to get everything set up. What it looks like working with us we schedule an onboarding call. On that onboarding call we need four things from you. Do you have photos of your best work? The 2nd thing we need is your customer database and whoever you want reactivated to leave a google review. The 3rd thing we need from you is a list of services because we are going to be building individual service pages for every service you do. The 4th thing we are going need from you is a list of your service areas. When would you be available for the onboarding call tomorrow, in the morning or the evening?\""
+    },
+    {
+      "stage": "6. Close",
+      "happened": "27:10 $297 with what's in it; a ChatGPT verification detour (27:36); 28:30 the $500 one-time; 29:51 why guys stay (\"our system just kind of works... tracking those three metrics\"); 30:36 the special as two things, $250 and the receptionist, the clip, \"normally $200 a month\"; 33:50 \"Which one would you like to get going with?\" He chose at 35:22. But $297 had been said at 08:38, \"I don't want to take $3,000 of your money\" at 25:38, and 35:56 \"Name on the card\" and 36:06 \"Card number\" were asked aloud. 33:24 \"the Missed Call Text-Back... weeds a lot of that crap out, too\" is not what the text-back does.",
+      "fix": "**The card (Brandon's line M):** the fix is the checkout link; never a card number aloud. **Spam (Q&A, \"We get a lot of spam calls\"):** \"Straight answer: it's not a spam blocker. Our number forwards everything to your line the same way your line gets it today, so if a robocaller hits you now, they'll still hit you... You can let a suspicious number go to voicemail without worrying, because if it was a real customer they get the text-back and you catch them anyway.\""
+    }
+  ],
+  "scoreboard": [
+    {
+      "problem": "1. Doesn't know website leads",
+      "said": "No",
+      "quote": "He has no website and said so himself, unprompted (07:58 \"I don't have a website, first of [all]\"). You said \"Leak number one in your bucket, right there, right?\" and at 09:00 narrated the question for other shops (\"normally, the guys that have a website, I'm like, how do you track your leads? They're like, I don't have any idea\"). The question that makes him say what his listing produces was never asked.",
+      "fix": "**Probe (Script, 3C, no website):** \"Right now you don't even have a website. So let me ask you this, do you know how much traffic you're getting from your Google listing? Or how many calls it's actually producing for you?\" Stop.\n**Educate (Script, 3C):** \"Because before you ever spend a dollar on Google Ads or Facebook Ads, the most valuable asset you have is this right here — your listing. And you're already getting traffic to it. You're just not doing everything in your power to capture it.\" Then: \"If you don't know your numbers you won't know how to scale. With our system you're going to be able to log into the backend on desktop and/or mobile. And track exactly how many leads you're capturing on a month-to-month basis.\""
+    },
+    {
+      "problem": "2. Form goes to an inbox / not texting leads back",
+      "said": "No",
+      "quote": "No website, so no form to ask about. The inbox teach was a statement (09:06 \"It drops into some email box that nobody reads, right? Okay\") and the text-back demo was shown (10:30, \"leading the customer to the dance floor\"). He said \"Correct. Yes\" (11:05) to a demo, not to a problem of his own.",
+      "fix": "**Educate (Script, 3C), after the listing-traffic probe, not before it:** \"Any form fill or widget fill gets automatically texted. As opposed to hitting your traditional website and praying and waiting for a response. This is what the workflow looks like on the backend.\" Then the Tareva lead and \"You can think of our system as if it's dancing with your prospect and then it's your job to come into the conversation and pick it up and close the deal. Does that make sense? Can you see why shops have this set up?\""
+    },
+    {
+      "problem": "3. Misses calls",
+      "said": "Yes",
+      "quote": "13:28 \"Like 5%.\" 13:50 \"Randomly. Yes\" to 10 calls a day. You said \"So you miss one. We're missing one a day\": 5% of 10 is one every two days, so \"one a day\" is not his number; the math at 15:03 ran on one deal a month, which is. \"What usually happens when you miss a call\" was told, not asked (14:15 \"they're just clicking the next one on the pack\").",
+      "fix": "**Probe (Script, 3D):** \"Naturally if you miss a call what usually happens?\" They answer.\n**Educate (Script, 3D):** \"Yes, that's definitely one of the things that happens. However, naturally, if you miss a call in a high-volume-based business like automotive, people need work done immediately. If you miss a call, naturally that person is just going to call the next business. Would you agree? With our missed call text-back feature, it prevents that lead from calling your competitor. Immediately texting them if you missed that call so that they know that they're being serviced by your brand and/or business. Does that make sense? Can you see why shops have this set up?\""
+    },
+    {
+      "problem": "4. Average ticket",
+      "said": "Yes",
+      "quote": "13:35 \"Like 5,000 to 8,000.\" Cut to $2,500 out loud (\"a crappy day... I'll even go half\") and the math said at 15:03 and again at 35:09. It landed after $297 was already on the table (08:38).",
+      "fix": "**Educate (Script, 3F), before any price:** \"You mentioned earlier your average order value is $5,000 to $8,000. Let's be conservative and call it $2,500. Let's say we just talked about one of our features, the missed call text back. Now if all we did was save you one missed call every 2 weeks you would still be 3-4x on a $297 investment. That doesn't include the smart website we build for you, the leads we capture, or the reviews we help you get. Can you see how easy it is to understand ROI? Does that make sense?\" Wait for the agreement. \"That's exactly why people stay with us month over month and we don't do contracts. It's very easy to understand your ROI when tracking these three metrics.\""
+    },
+    {
+      "problem": "5. No review process / manual",
+      "said": "No",
+      "quote": "\"How are you getting reviews at the moment?\" was never asked. You read the count off the listing (15:03 \"Right now, you have 142 reviews. Now that's really good\"), taught consistency well (15:41 \"if they're all five from five years ago and you have seven reviews, but they all came in the last two months, you will rank higher\"), and got \"CCC\" (16:04). \"Key factor for ranking\" was told, not asked.",
+      "fix": "**Probe (Script, 3E):** \"The third metric is how many reviews are we able to get month over month. How are you getting reviews at the moment?\" Stop.\n**Educate (Script, 3E):** \"When it comes down to ranking higher on Google, do you know one of the key factors for ranking higher?\" They answer. \"Yes, correct. One of the things Google looks at is reviews. However Google doesn't care if you have 500 Google reviews. Google wants to see consistent reviews week over week. And our system helps you automatically do that without having to reach out to your clients yourself as well as outrank your competitors along the way. Does that make sense?\""
+    },
+    {
+      "problem": "6. Hasn't optimized listing / doesn't know what was done",
+      "said": "Yes",
+      "quote": "20:00 \"Oh, like one year or two years.\" You said \"Okay, got you, got you,\" said the winning formula once and ran the three findings. The $500 landed at 28:30 as \"the Google slash Chat GPT optimization.\"",
+      "fix": "**Educate (Script, Stage 4, the realtor line):** \"There's a winning formula to building these listings out the right way. Think about selling a house you hire an agent. If you hire the wrong agent who doesn't have the formula to list it correctly, what happens? It sits. Google listings work exactly the same way.\" Then (Script, Stage 4): \"Do you know what the map pack is?\" They answer. \"If anyone were to look up 'auto body shop near me' in your area or city, Google is going to recommend 3-5 businesses... You're probably wondering: How do I get to the top of this, right?\""
+    }
+  ],
+  "readOwner": [
+    {
+      "said": "**07:58** \"Okay. I don't have a website, first of [all].\"",
+      "belief": "Not on the list, in his words: he knows the website is his leak and came to buy one. Educated: No; the answer was the price.",
+      "educated": "No",
+      "did": "\"I noticed that. I noticed that... Leak number one in your bucket, right there, right?\" then 08:38 \"$297 a month, month to month, no contract, no setup fee... So that we got the price in the mind.\"",
+      "fix": "**Bridge (Brandon's line A):** \"You're probably curious why shops like yours have this setup versus a traditional website, right?\" Wait for the yes.\n**Educate (Script, 3B):** first gear word for word, \"Does that make sense?\", the yes, then the three metrics.\n**Probe (Script, 3C, no website):** \"Right now you don't even have a website. So let me ask you this, do you know how much traffic you're getting from your Google listing? Or how many calls it's actually producing for you?\" Stop. Never the price in this answer (Brandon's line L). Brandon's Lines has no opener for a shop with no website at all; asked in the Note to Brandon."
+    },
+    {
+      "said": "**11:18** \"So you put the website and then how... How are you going to do to people come see my... your website?\" and **17:55** \"The only question I... I would like more traffic coming by.\"",
+      "belief": "New business means more traffic. Educated: Partly; he agreed people find him on Google (\"Yes,\" 11:50) but was told, not asked, and at 17:55 the rep agreed with the diagnosis first (\"Exactly\").",
+      "educated": "Partly",
+      "did": "11:37 \"people are looking for you already... they go on Google. Do you agree?\" \"What stops people from engaging with you today? Number one is you don't have a website,\" younger folks text, then straight to Metric 2 at 13:16. 18:05 \"Exactly... Guys think that they need to run ads... If you ran ads today, you would be lighting money on fire,\" into the map pack. First gear in his own words at 24:17, and \"I won't even talk to you about ads right now\" at 24:41, before he had admitted what his listing produces.",
+      "fix": "**Probe (Brandon's line E):** \"Do you know how much traffic you're getting from your Google listing? Or how many calls it's actually producing for you?\" Stop.\n**Acknowledge (Brandon's line E):** say the review count out loud. 142 reviews. A shop with that many reviews is already getting traffic to its listing. He's just not doing everything in his power to capture it.\n**Educate (Brandon's line C):** \"Most operators we talk to, the first thing they think about when getting new business into their shop is that they have to run paid ads. That's like going from second gear to fourth gear without starting at first gear. First gear is utilizing the freest, most valuable asset you have to your business, which is your Google My Business listing, and having a system in place to really capture that traffic and work that traffic at a high level.\""
+    },
+    {
+      "said": "**17:00** \"So I'm not going to get a two-star review on Google.\"",
+      "belief": "The review system keeps bad reviews off his profile. Educated: No; the rep had planted it at 16:07 (\"Three and below are going to go off to a private feedback form... Or just not have them land at all\").",
+      "educated": "No",
+      "did": "\"I can't ever stop someone from coming to Google and doing it. But what happens is if they say, I'm going to give them two stars, it'll say, oh, I'm sorry to hear that... it'll just go off to you... people aren't doing that.\"",
+      "fix": "**Educate (Brandon's line K):** \"It's not about guaranteeing a 5-star rating. We don't do any black-hat methods to remove bad reviews. We help you get more reviews to push a bad one down.\" Then: \"Google doesn't care if you have 500 Google reviews. Google wants to see consistent reviews week over week.\""
+    },
+    {
+      "said": "**22:15** \"Well, I don't do, I don't own much of Google everything. And my son... do the posts.\" **25:00** \"Okay, in the future, there's any way that you can make some posts on Facebook, on Instagram, for My Body Shop?\"",
+      "belief": "Social posts bring business. Educated: Partly; foundation first was said, but as a package he could buy later.",
+      "educated": "Partly",
+      "did": "22:36 \"your last post is from May 2024... can't have that, man... you need to be posting a little bit more... put the link back to your request a quote.\" 25:12 \"we do run social media marketing campaigns. It's a different package... not something I would recommend today.\" 25:38 \"I don't want to take $3,000 of your money.\"",
+      "fix": "**Educate (Q&A, \"Is it just Google, or Yelp too? Can I keep doing Facebook?\"):** \"We focus on Google, because that's where people look for a shop. We don't run Yelp or Facebook. Keep doing Facebook if it's working for you. Just send those people to your new website instead of the DMs, so nothing gets lost and you can see every lead in one place. And remember, anyone who sees your Facebook ad looks you up on Google before they call.\" The Q&A says we don't run Facebook; \"a different package\" was promised here, and it is asked in the Note to Brandon."
+    },
+    {
+      "said": "**26:05** \"My normally customer is returning customers or recommended customers. Because if I see the traffic new customers from not recommended, it will be around 20%. But my work is word-to-word or people coming by or recommend from friends.\"",
+      "belief": "Referrals and word of mouth are my business; the internet isn't where my customers come from. Educated: No; the rep accepted the frame (\"Gotcha\") and offered a campaign.",
+      "educated": "No",
+      "did": "\"Gotcha. So here's the other thing. We talked about the reviews, right? So we can use that same type of thing to launch a campaign. I can take your guys from a year ago and go, hey, man, come on back... 20% off... refer a friend or family\" (26:36). Then \"let's talk Turkey\" (27:08).",
+      "fix": "**Educate (Q&A, \"I get plenty of referrals\"):** \"That's great. Referrals mean you do good work. But think about what happens when your buddy tells his neighbor about you. The first thing that neighbor does is look you up on Google before he calls. If he sees 20 reviews and the shop down the street has 200, who does he call? So your referrals are already going to Google. We just make sure that when they get there, they see hundreds of reviews and they call you, not the other guy. And a review is a referral that works while you sleep.\"\n**Probe (Q&A, same entry):** \"Let me ask you, when a referral calls and you're under a car, what happens?\""
+    },
+    {
+      "said": "**28:08** \"Okay, because I noticed that right now everyone says a body shop near me with ChatGPT and it starts popping up.\"",
+      "belief": "None stated; he is confirming AI search matters to him. Educated: Partly; a feature answer inside the close.",
+      "educated": "Partly",
+      "did": "\"Yep, so this, you will pop up more with our website because ChatGPT can see who you are. But then when we verify this for you, then you're like going to be extra in front of a bunch more people\" (28:18 to 28:25), and ChatGPT verification was folded into the $500 at 28:30.",
+      "fix": "No approved answer in project knowledge for ChatGPT search or ChatGPT verification. Closest script principle (Q&A, \"How does the SEO work?\"): \"We build out your service pages and service area pages so you show up in regular search for the jobs you actually want. And the site itself is built right underneath: clean page structure, fast load times, proper headers, the technical stuff Google checks before it ranks you.\" Asked in the Note to Brandon."
+    },
+    {
+      "said": "**29:04** \"I have a question also. Do I have to start putting more photos or something like that?\"",
+      "belief": "None; he is picturing onboarding. Educated: Yes; the four things were given.",
+      "educated": "Yes",
+      "did": "\"Great question. So what it looks like working with us is we're going to have an onboarding meeting... bring photos of your best work... the list of your customer database at a CCC... list of services... and a list of service areas,\" then the Eastside service-area page (29:10 to 29:51). \"Morning or evening\" was not asked.",
+      "fix": "**The four things, then lock the time (Script, Stage 5):** \"When would you be available for the onboarding call tomorrow, in the morning or the evening?\""
+    },
+    {
+      "said": "**32:35** \"So it automatically is going to answer if somebody speaks Spanish or English?\" **33:00** \"And that receptionist is going to answer when I'm busy in another call, or always?\"",
+      "belief": "None; he is sizing up the receptionist. Educated: Partly; the mechanics were answered, and \"which one\" got \"Up to you.\"",
+      "educated": "Partly",
+      "did": "\"start the call with, hi, this is Mary from El Paso Collision, English or Espanol? And when the customer answers, she will switch automatically.\" \"Up to you. Some guys like to put her in front, because they're inside of a one-man show... if she can't sort out what's going on initially, she'll transfer to the shop.\"",
+      "fix": "**Educate (Q&A, \"Does it answer calls?\"):** \"My honest recommendation is to first see how much lead flow is actually coming in, and then decide if you need a machine catching calls. If you don't have anyone who can jump into the system and work those conversations, that's when the receptionist earns its money.\" **Spanish (Q&A, \"What about Spanish?\"):** \"We can adjust this to Spanish, and we can help you with that talk track so you appeal to the Spanish market too.\""
+    },
+    {
+      "said": "**36:08** \"I don't have it right now with me. Can you send me a link and I can fill it out?\" **36:30** \"No, I leave the business card on the office.\" **37:27** \"Okay, let's do it tomorrow at 9.\"",
+      "belief": "None; he had already said yes (35:22, 35:30). Educated: not applicable; the rep argued with his reason before sending the link he asked for.",
+      "educated": "No",
+      "did": "\"Where's your card at, man?... lying around? Well, where's the office? I thought you'd drive to your office... Oh, Jesus\" (36:12 to 36:22), \"You're not going to disappear on me now, are you?\" (37:44), \"you need this\" (37:51). The link was sent at 38:04 with \"look for the GMB Optimization and just add that on so that it becomes 1141\"; his 9 became a 10 o'clock call to \"confirm everything.\"",
+      "fix": "**Acknowledge (Brandon's line M):** the checkout link, sent the moment he asks for it. Never a card number aloud.\n**Lock the time (Script, Stage 5):** \"When would you be available for the onboarding call tomorrow, in the morning or the evening?\"\n**Then the total, once (Q&A, \"Explain the special again\"):** \"So today is $891 plus $250, $1,141, and then $297 a month starting month four.\""
+    }
+  ],
+  "fathom_recording_id": 209484029
+}
