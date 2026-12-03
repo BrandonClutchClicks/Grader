@@ -1,6 +1,16 @@
 [
   {
     "rep": "Todd Cowie",
+    "owner": "Taher",
+    "shop": "TT Truck Service, Louisville, KY",
+    "date": "2026-12-03",
+    "closed": true,
+    "id": "2026-12-03-todd-cowie-tt-truck-service",
+    "problems": "3 of 6",
+    "fathom_recording_id": 209252338
+  },
+  {
+    "rep": "Todd Cowie",
     "owner": "Jesus Marquez",
     "shop": "Marquez Diesel, Laredo, TX",
     "date": "2026-12-02",
