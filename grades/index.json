@@ -1,6 +1,16 @@
 [
   {
     "rep": "Todd Cowie",
+    "owner": "Bernhard \"Ben\" Wuerfler",
+    "shop": "Specialty Car Craft, Los Angeles, CA",
+    "date": "2026-12-04",
+    "closed": true,
+    "id": "2026-12-04-todd-cowie-specialty-car-craft",
+    "problems": "2 of 6",
+    "fathom_recording_id": 209864520
+  },
+  {
+    "rep": "Todd Cowie",
     "owner": "Teodoro Andrade",
     "shop": "Lolo's Auto Repair, Derry, NH",
     "date": "2026-12-04",
