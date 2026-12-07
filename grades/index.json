@@ -1,6 +1,16 @@
 [
   {
     "rep": "Todd Cowie",
+    "owner": "Emanuel Duran",
+    "shop": "Southern Mobile Diesel Services, San Antonio, TX",
+    "date": "2026-12-07",
+    "closed": false,
+    "id": "2026-12-07-todd-cowie-southern-mobile-diesel-services",
+    "problems": "4 of 6",
+    "fathom_recording_id": 210296741
+  },
+  {
+    "rep": "Todd Cowie",
     "owner": "Bernhard \"Ben\" Wuerfler",
     "shop": "Specialty Car Craft, Los Angeles, CA",
     "date": "2026-12-04",
