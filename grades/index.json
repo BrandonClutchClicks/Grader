@@ -1,6 +1,16 @@
 [
   {
     "rep": "Todd Cowie",
+    "owner": "Arnold Castro",
+    "shop": "A's Auto & Truck Repair LLC, Marshall and Woodbridge, VA",
+    "date": "2026-12-07",
+    "closed": true,
+    "id": "2026-12-07-todd-cowie-as-auto-and-truck-repair",
+    "problems": "3 of 6",
+    "fathom_recording_id": 210336171
+  },
+  {
+    "rep": "Todd Cowie",
     "owner": "Emanuel Duran",
     "shop": "Southern Mobile Diesel Services, San Antonio, TX",
     "date": "2026-12-07",
