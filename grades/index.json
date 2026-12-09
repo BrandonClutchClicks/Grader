@@ -1,6 +1,26 @@
 [
   {
     "rep": "Todd Cowie",
+    "owner": "Allison Montes (for Camaron Smith)",
+    "shop": "Camaron Smith's shop (name not on the recording)",
+    "date": "2026-12-09",
+    "closed": false,
+    "id": "2026-12-09-todd-cowie-camaron-smith",
+    "problems": "3 of 6",
+    "fathom_recording_id": 211388293
+  },
+  {
+    "rep": "Todd Cowie",
+    "owner": "Mike Boparai",
+    "shop": "Vanco Truck & Auto Plaza, Stockton, CA",
+    "date": "2026-12-09",
+    "closed": true,
+    "id": "2026-12-09-todd-cowie-vanco-truck-and-auto-plaza",
+    "problems": "2 of 6",
+    "fathom_recording_id": 211354041
+  },
+  {
+    "rep": "Todd Cowie",
     "owner": "Thomas Pugh",
     "shop": "Warren Tire & Service Center, Brazil, IN",
     "date": "2026-12-09",

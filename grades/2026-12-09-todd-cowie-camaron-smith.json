@@ -1,0 +1,140 @@
+{
+  "rep": "Todd Cowie",
+  "owner": "Allison Montes, on the call for Camaron Smith, who booked it and was not on it (\"I don't know why he has me on this call, honestly,\" 09:46). The shop's name is never said on the recording. She was working the counter during the call and served two walk-in customers (17:03, 19:02). Did not watch the video (\"No, I did not,\" 02:32); it was played. Came in thinking the call was about ads: \"I thought this was an ad... that's the only thing that, you know, we've talked about and even considered\" (09:46). The website \"has been up for like two months\" (09:46), built and tracked by \"Misty, that does our website\" (10:43): \"October, there was 12 clicks, November, there was 12 clicks\" (10:43), and \"how many of those converted? I couldn't tell you\" (10:43). The contact form \"goes to the IONOS, like, email... That Misty keeps track of\" (13:01); \"like, one\" form fill last month, from a dealership they do warranty work for (13:24). Low-end ticket \"$400\" (11:59). Not running LSAs or pay-per-click (16:10). The recording ends at 19:02, mid-call.",
+  "shop": "Name not on the recording. Independent auto repair shop that \"work[s] with a dealership, and we do all their warranty work\" (13:24). Website is two months old, built by Misty, all services on one page (14:22), click-to-call and a contact form that lands in an IONOS inbox (13:01). Competitors on the map pack: Fath Automotive (sponsored) and JJ's Auto Care (organic), which Allison knows (\"I know where they're at,\" 16:40). Review count, listing state and city are not on the recording.",
+  "date": "2026-12-09",
+  "closed": false,
+  "outcome": "Not closed on the recording. The recording ends at 19:02 while Allison serves a second walk-in customer, right after the Tareva demo and \"Does that make sense?\" \"Yes.\" No reviews metric, no money math against the price, no listing diagnosis, no transition and no close are on it. Camaron Smith, who booked the call, was never on it and never asked for. No follow-up is booked on the recording. Owner said 3 of 6 problems.",
+  "flag": "",
+  "why": "Allison came to the call for one thing, ads (\"that's the only thing we've talked about and even considered,\" 09:46), with a two-month-old site she believes is covered. By 19:02 she had heard a price (14:37), a list of what makes a site smart, and the Tareva demo, and she had said three leaks in her own words (she can't say how many clicks converted, the form goes to an IONOS inbox, her low ticket is $400). What she never heard was why a smart website exists versus Misty's, and that ads are fourth gear: \"We can talk about an ads package\" (10:43), \"Oh, you're not yet\" (16:10) and \"if you want to run ads... it's a moot point\" (16:52) kept ads on the table instead of taking them off. And the person who decides, Camaron, was never on the call.",
+  "three": [
+    {
+      "happened": "**09:46** \"I don't know why he has me on this call, honestly. Like he just said, we have a website. That we just got made. I thought this was an ad.\" Her first words after the video, and they are about what the product is: she thinks it is ads and she thinks a website is a website. You said \"Are you guys looking to run ads?\" and then \"Okay, so this is your website here, right?\" Then at **10:43**, after she couldn't say how many clicks converted, \"No problem. We can talk about an ads package. I just want to ask a couple of questions, make sure that I think it's the right fit to run ads.\" The bridge was never asked, first gear was never said, and she never agreed to hear why shops have this set up before she heard a price (14:37).",
+      "say": "**Acknowledge (Brandon's line A):** \"Well Allison, that's a great question. That's one of the key features as well as metrics we track every single month when using the smart website system.\"\n**Bridge (Brandon's line A):** \"You're probably curious why shops like yours have this setup versus a traditional website, right?\" Wait for the yes.\n**Educate (Brandon's line C, word for word):** \"Most operators we talk to, the first thing they think about when getting new business into their shop is that they have to run paid ads. That's like going from second gear to fourth gear without starting at first gear. First gear is utilizing the freest, most valuable asset you have to your business, which is your Google My Business listing, and having a system in place to really capture that traffic and work that traffic at a high level. Does that make sense?\" Wait for the yes. Then (Script 3B): \"The reason why people pay us $297 a month and we don't do contracts it's because we track three metrics every month so you can understand your Return On Investment: leads captured from the traffic you're already getting, how many missed calls we save you, and how many reviews we help you get month over month.\" Then the question you did ask: \"How many leads did you get in the last 30 days?\"",
+      "why": "She walked in with ads as the only thing on the table; until she agrees out loud that first gear comes before ads, every feature after it is a bolt-on to Misty's site and the price at 14:37 is a second bill next to an ads budget."
+    },
+    {
+      "happened": "**02:57** \"And I usually ask at this point, who else?\" The video started and the question was never finished. **09:46** \"I don't know why he has me on this call, honestly.\" She told you she is not the one who booked it, and Camaron was never asked for; she served walk-ins at 17:03 and 19:02 and the recording ends at the counter.",
+      "say": "**Probe (Script Stage 1):** \"Before we get into it — is there anyone else that needs to be on this call? Maybe a co-founder, a partner, anything like that?\" Then (Script, closer tip): if they name someone who isn't on the call, ask \"can they join now?\" If not, run the demo and book the next call with Camaron on it.\n**Acknowledge (Script Stage 1):** \"Most of the time people watch that video, they have a few questions about how the system works. We get those answered — and if everything makes sense, we get you going. Does that sound good?\" Wait for the yes.",
+      "why": "The person who decides was not on the call, and the person who was told you so in her first sentence; everything after it was going to be relayed by someone working the counter."
+    },
+    {
+      "happened": "**11:48** \"So, I call your shop. What happens if you miss the call?\" **11:59** \"There's no AI that, you know, sends them a phone number or anything.\" She never said she misses calls. You asked her ticket (\"$400\"), cut it to $200 and said \"If you miss a call, that's $200 that's just walked off to the next shop. And in fact, it's more because you would have spent money on the ad to get the customer to call you, right?\" (12:38). The math was run on a leak she had not given you, with no stop, and built on the ad spend she doesn't have.",
+      "say": "**Probe (Script 3D):** \"Second metric we track on a month-to-month basis And why, guys, stay with us month over month and we don't do contracts? We help them track how many missed calls we save them. Do you guys ever get any missed calls?\" Stop. Wait for the yes. \"If I were to ask you, for anyone that walks through your doors today, what would you say your average ticket size is?\" Stop. \"Naturally if you miss a call what usually happens?\" Stop.\n**Educate (Script 3D, then 3F before any price):** \"If you miss a call, naturally that person is just going to call the next business. Would you agree? With our missed call text-back feature, It prevents that lead from calling your competitor.\" Then: \"You mentioned earlier your average order value is $400. Now if all we did was save you one missed call every 2 weeks you would still be 3-4x on a $297 investment. That doesn't include the smart website we build for you, the leads we capture, or the reviews we help you get. Can you see how easy it is to understand ROI?\"",
+      "why": "She gave you $400 but not the missed call; the stop makes the missed call hers, the 3-4x makes $297 small before she hears it, and leaving ads out of the math is what takes ads off the table."
+    }
+  ],
+  "oneMore": "**14:02** \"now look, if you're married to this website, there's something that I can show you that we can kind of hybrid this situation.\" She had just said the site is two months old and tracked by Misty; conceding it and offering to bolt on is the belief she walked in with (\"we have a website that we just got made\"). **Say this (Brandon's line D):** \"Okay cool, it's great that you have a new website. With it up two months right now, how much traffic are you actually capturing? How many leads are you actually capturing?\" Stop. Then (Script 3C): \"And that's exactly why people use a smart website system as opposed to a traditional one. If you don't know your numbers you won't know how to scale.\" Then smart versus traditional: a system that not only captures the leads but works them at a high level so none of it slips through the cracks. Never a hybrid on the site she has.",
+  "didWell": [
+    "**10:26–10:43** \"And how's it working for you?... So, you are able to track the leads that are coming in from the website?... How many leads did you get in the last 30 days, would you say?... And how many of those converted?\" \"I couldn't tell you.\" That is problem one in her own words, and it is the probe Brandon runs on a new site.",
+    "**12:52** \"On our Contact Us, you have a form fill. Where does this form fill go?\" \"goes to the IONOS, like, email.\" Then \"did you get any of these form fills last month?\" \"there was, like, one.\" Problem two in her words, with the number, and the Tareva demo and the dancing line landed at 18:14–19:02 (\"Does that make sense?\" \"Yes\")."
+  ],
+  "followUp": "Nothing is booked on the recording. If this call continued by phone after 19:02 (you offered at 00:00 to \"do the audio part on the phone\"), the rest is not graded here. Open the next call with Camaron Smith on it, and open on her numbers: a two-month-old site, 12 clicks a month, one form fill, and nobody can say how many converted. That is \"do you know how many leads you're capturing from your website right now?\" answered already; run the bridge before anything else.",
+  "counts": {
+    "problems": "3 of 6",
+    "beliefs": "0 of 4",
+    "missed": "7"
+  },
+  "breakdownNote": "Fathom's speaker labels are wrong for most of this call (nearly all of Todd's lines are labeled allison montes); every line is attributed by content. The recording ends at 19:02, mid-call, while Allison serves a walk-in; Metric 3, the money against the price, the listing, the transition and the close are not on it, and those rows say so. The shop's name is not on the recording. The setter's handoff note was not available to this grade; Todd was clearly surprised that Allison, not Camaron, was on the call and that she \"thought this was an ad,\" so if either was in the handoff note, the call opened on something he should have walked in with.",
+  "stages": [
+    {
+      "stage": "1. Intro + Frame",
+      "happened": "Audio took two minutes to connect (00:00–02:25). Path set (\"we're going to start with a little video... And then we answer, do everything make sense? Get you going. Fair enough,\" 02:43). The decision-maker gate was started (\"And I usually ask at this point, who else?\" 02:57) and cut off by the video; never finished. The shop was never named or confirmed. She said at 09:46 \"I don't know why he has me on this call.\"",
+      "fix": "**Script Stage 1:** \"Pleasure to have you on. I know we're going to be talking about [SHOP NAME]. Is that the only shop you run, or do you run multiple?... Before we get into it — is there anyone else that needs to be on this call? Maybe a co-founder, a partner, anything like that?\" If she names Camaron, ask \"can they join now?\""
+    },
+    {
+      "stage": "2. Video Check",
+      "happened": "\"did you get a chance to watch the video we sent over?\" \"No, I did not\" (02:32). Screen shared and the full video played (02:57–09:40) before any question. Then \"So what questions came top of mind for you?\" (09:46).",
+      "fix": "Run as the Script says. Nothing to fix here."
+    },
+    {
+      "stage": "3. Product Value & Application",
+      "happened": "First statement (\"I thought this was an ad,\" 09:46) got \"Are you guys looking to run ads?\" and the website lookup; then \"We can talk about an ads package\" (10:43). No bridge; \"I do want to back up a couple of steps before you start running ads\" (10:43) was the only piece of first gear. Metric 1: asked and stopped (\"how many of those converted?\" \"I couldn't tell you,\" 10:43), form question asked (\"IONOS email,\" 13:01), taught (\"people aren't using email anymore... praying and waiting,\" 13:12–13:55), demo shown at 18:14 and checked (\"Yes,\" 19:02). Metric 2: \"What happens if you miss the call?\" without asking whether she misses any; ticket \"$400\" (11:59); $200 math at 12:38 with ad spend added. Metric 3: not on the recording. Money: the one missed-call line at 12:38, no ROI against $297; the price came at 14:37.",
+      "fix": "**Script 3B, in order:** \"Before I jump into that — I'm sure you're probably asking yourself, why do shops use a smart website system versus a traditional website, and how do they actually see a return on it? Is that a fair assumption, Allison?\" Wait for the yes. First gear word for word. \"Does that make sense?\" Wait for the yes. Then the three metrics. Then Metric 1 (which you ran), Metric 2 with the stop, Metric 3 (\"How are you getting reviews at the moment?\"), and the money against $297 before the price."
+    },
+    {
+      "stage": "4. GMB Upsell",
+      "happened": "Not on the recording. A live search was opened at 16:10 (Fath Automotive sponsored, JJ's Auto Care organic) and \"when that is married up to what we're going to talk about in a minute on your Google listing\" (16:00) pointed at it, but no \"when did you last optimize,\" no winning-formula frame and no findings before 19:02.",
+      "fix": "**Script Stage 4, when you get there:** \"when was the last time you optimized this listing?\" Stop. **Brandon's line J:** \"Well Allison, there is a winning formula to get your listing set up the right way to increase your chances of ranking higher on the map pack, outside of us getting you reviews on our $297/month package.\" Then the three findings in order, each opening with \"when it comes down to the winning formula...\""
+    },
+    {
+      "stage": "5. Transition",
+      "happened": "Not on the recording.",
+      "fix": "**Script Stage 5:** the timeline, the four things, \"When would you be available for the onboarding call tomorrow, in the morning or the evening?\" With Camaron on the call."
+    },
+    {
+      "stage": "6. Close",
+      "happened": "Not on the recording. The price was said at 14:37 (\"So we're $297 a month. There's no contract. It's month to month\"), before the bridge, before the Tareva demo, before reviews and before any math against it.",
+      "fix": "**Brandon's line L:** price only after the math. **Script Stage 6, when you get there:** $297, then the listing at $500, then why guys stay, then the special as two things, then \"Which one do you want to get started with?\""
+    }
+  ],
+  "scoreboard": [
+    {
+      "problem": "1. Doesn't know website leads",
+      "said": "Yes",
+      "quote": "**10:30** \"I mean, I see people are clicking on it.\" **10:43** \"Misty, that does our website, and so I'm looking at it right now, and October, there was 12 clicks, November, there was 12 clicks.\" \"And how many of those converted?\" \"I couldn't tell you.\" The \"Okay. Good.\" at 10:43 accepted clicks as leads for a moment, but the next question got her to say she doesn't know, and the teach came at 14:37 (\"you can't really effectively track leads. Like clicks, okay, but leads, not so much\").",
+      "fix": "**Educate (Script 3C), right after \"I couldn't tell you\":** \"And that's exactly why people use a smart website system as opposed to a traditional one. If you don't know your numbers you won't know how to scale. With our system you're going to be able to log into the backend on desktop and/or mobile. And track exactly how many leads you're capturing on a month-to-month basis.\" Then the form question you asked."
+    },
+    {
+      "problem": "2. Form goes to an inbox / not texting leads back",
+      "said": "Yes",
+      "quote": "**13:01** \"goes to the IONOS, like, email... That Misty keeps track of.\" **13:24** \"I haven't heard of any, so, no, there was, like, one, or, one that was filled out. It was, because we work with a dealership, and we do all their warranty work.\" Misty watching an inbox is the manual process. You said \"Here's something you're not going to want to hear. people aren't using email anymore\" (13:12) and \"Businesses, I agree, right? Businesses are patient\" (13:24); the Tareva demo came at 18:14, after the price.",
+      "fix": "**Missed opportunity:** 13:01, \"That Misty keeps track of,\" answered with \"people aren't using email anymore.\" **Educate (Brandon's line B):** \"Hey, this is exactly why people use this system, so that you don't have to text them back manually. That lead is still waiting for your response, praying and waiting for your response.\" Then (Script 3C): \"So here's the thing even if you had the best receptionist watching that inbox 24/7 and they are responding to that lead within 5 minutes or less. Most people aren't even going to respond to you. You know why?\" Stop. \"Any form fill or widget fill gets automatically texted. As opposed to hitting your traditional website and praying and waiting for a response.\" Then the Tareva lead you showed."
+    },
+    {
+      "problem": "3. Misses calls",
+      "said": "No",
+      "quote": "**11:48** \"So, I call your shop. What happens if you miss the call?\" **11:59** \"There's no AI that, you know, sends them a phone number or anything.\" She said what is missing, not that she misses calls; \"do you guys ever get any missed calls?\" was never asked, and the $200 math at 12:38 was run on it anyway.",
+      "fix": "**Probe (Script 3D):** \"Do you guys ever get any missed calls?\" Stop. Wait for the yes. \"Naturally if you miss a call what usually happens?\" Stop. **Educate (Script 3D):** \"Yes, that's definitely one of the things that happens. However, naturally, if you miss a call in a high-volume-based business like automotive, people need work done immediately. If you miss a call, naturally that person is just going to call the next business. Would you agree? With our missed call text-back feature, It prevents that lead from calling your competitor... Does that make sense? Can you see why shops have this set up?\""
+    },
+    {
+      "problem": "4. Average ticket (a number)",
+      "said": "Yes",
+      "quote": "**11:59** \"I don't see.\" Then, on the low end: \"$400.\" Cut to $200 out loud (\"I'll even go even more conservatively and just say $200 for fun,\" 12:38). The math stopped at one missed call (\"that's $200 that's just walked off to the next shop\") and added ad spend she doesn't have; it was never run against $297.",
+      "fix": "**Educate (Script 3F, before the price at 14:37):** \"You mentioned earlier your average order value is $400. Let's say we just talked about one of our features, the missed call text back. Now if all we did was save you one missed call every 2 weeks you would still be 3-4x on a $297 investment. That doesn't include the smart website we build for you, the leads we capture, or the reviews we help you get. Can you see how easy it is to understand ROI? Does that make sense?\" Wait for the yes. \"That's exactly why people stay with us month over month and we don't do contracts.\""
+    },
+    {
+      "problem": "5. No review process / manual",
+      "said": "Not on recording",
+      "quote": "Not reached before the recording ends at 19:02. \"How are you getting reviews at the moment?\" was never asked on what was recorded.",
+      "fix": "**Probe (Script 3E):** \"The third metric is how many reviews are we able to get month over month. How are you getting reviews at the moment?\" Stop. **Educate (Script 3E):** \"Anyone that you have in your QuickBooks, Techmetric, Shopmonkey, wherever you're storing your previous database, we take that list. And we reactivate them to push them to leave a Google review... When it comes down to ranking higher on Google, do you know one of the key factors for ranking higher?\" Stop. \"Google doesn't care if you have 500 Google reviews. Google wants to see consistent reviews week over week.\""
+    },
+    {
+      "problem": "6. Hasn't optimized the listing / doesn't know what was done",
+      "said": "Not on recording",
+      "quote": "Not reached before the recording ends at 19:02. The map pack was on screen at 16:10 (Fath Automotive sponsored, JJ's Auto Care organic) but her listing was never pulled up and \"when was the last time you optimized this listing?\" was never asked on what was recorded.",
+      "fix": "**Probe (Script Stage 4):** \"When was the last time you optimized this listing?\" Stop. \"But what did they actually do to optimize it? That's the biggest thing.\" **Educate (Brandon's line J):** \"Well Allison, there is a winning formula to get your listing set up the right way to increase your chances of ranking higher on the map pack, outside of us getting you reviews on our $297/month package.\""
+    }
+  ],
+  "readOwner": [
+    {
+      "said": "**09:46** \"I thought this was an ad.\" \"I mean, that's the only thing that, you know, we've talked about and even considered.\" **16:10** \"We're not running either one.\"",
+      "belief": "New business means paid ads. Educated: No, and the rep agreed with it three times: \"No problem. We can talk about an ads package... make sure that I think it's the right fit to run ads\" (10:43), \"Oh, you're not yet\" (16:10), \"if you want to run ads, that's going to be... a moot point because you're going to be at the top of the list\" (16:52). \"I do want to back up a couple of steps before you start running ads\" (10:43) was the only piece of first gear, and the ad spend was added to the missed-call math at 12:38.",
+      "educated": "No",
+      "did": "09:46 \"Are you guys looking to run ads?\" 10:43 \"people come to me going, I got to run ads... No problem. We can talk about an ads package. I just want to ask a couple of questions, make sure that I think it's the right fit to run ads, but I do want to back up a couple of steps before you start running ads.\" 16:10 \"Oh, you're not yet. Oh, that's right.\" 16:52 \"if you want to run ads, that's going to be. It's a moot point because you're going to be at the top of the list, right?\"",
+      "fix": "**Probe (Brandon's line C):** \"Would you know how many leads you're capturing from your site at the moment?\" Stop. (She answered this at 10:43: \"I couldn't tell you.\")\n**Educate (Brandon's line C):** \"Most operators we talk to, the first thing they think about when getting new business into their shop is that they have to run paid ads. That's like going from second gear to fourth gear without starting at first gear. First gear is utilizing the freest, most valuable asset you have to your business, which is your Google My Business listing, and having a system in place to really capture that traffic and work that traffic at a high level.\" Then (Q&A, \"So you guys do Google Ads?\"): \"If we sold you on ads, we'd be burning your money. First gear is your Google My Business listing and a website that actually turns the traffic into leads. Does that make sense?\" Never \"we can talk about an ads package\" before that yes."
+    },
+    {
+      "said": "**09:46** \"Like he just said, we have a website. That we just got made.\" \"It's been up for like two months.\"",
+      "belief": "A website is a website; a new one is covered. Educated: Partly. The probe was run and got the number she can't give (\"how many of those converted?\" \"I couldn't tell you,\" 10:43), and smart versus traditional was explained at 14:37; but \"if you're married to this website, there's something that I can show you that we can kind of hybrid this situation\" (14:02) conceded the site, and the explanation came after the price.",
+      "educated": "Partly",
+      "did": "09:46 \"Okay, so this is your website here, right? Okay, and you just got it made?\" 10:26 \"And how's it working for you?\" 14:02 \"now look, if you're married to this website, there's something that I can show you that we can kind of hybrid this situation.\" 14:22 \"You have all your services listed on one page.\" 14:37 \"the traditional, like you have today, you have your click to call, you have a form fill... but you can't really effectively track leads.\"",
+      "fix": "**Probe (Brandon's line D):** \"Okay cool, it's great that you have a new website. With it up two months right now, how much traffic are you actually capturing? How many leads are you actually capturing?\" Stop.\n**Educate (Script 3C, then Brandon's line D):** \"If you don't know your numbers you won't know how to scale.\" Then smart versus traditional: a system that not only captures the leads but works them at a high level so none of it slips through the cracks. Never a hybrid on the site she has."
+    },
+    {
+      "said": "**13:24** \"It was, because we work with a dealership, and we do all their warranty work.\"",
+      "belief": "The work comes from the dealership, so the form and consumer leads aren't where the money is. Educated: No, and the rep agreed with it: \"Businesses, I agree, right? Businesses are patient, and they'll send you an email, and no problem\" (13:24), then moved to consumers. A shop whose volume comes from a dealership has no entry in Brandon's Lines.",
+      "educated": "No",
+      "did": "13:24 \"Okay. So businesses, I agree, right? Businesses are patient, and they'll send you an email, and no problem. A consumer might send you an email, and you might respond, and you might respond in five minutes, but then you never hear anything, right?\"",
+      "fix": "No approved answer in project knowledge for a dealership-warranty shop. Closest script principle (Script 3D, the demographics box): \"Look — there's going to be a percentage of people who call you, and a percentage who never will... So you want to appeal to both. Capture the guy who calls, and capture the guy who never will. And that's exactly why people use a smart website system as opposed to a traditional one.\" The dealership line itself is in the Note to Brandon."
+    },
+    {
+      "said": "**09:46** \"I don't know why he has me on this call, honestly.\" **17:03** \"Hey, I'm so sorry, Todd. Give me one second.\" **19:02** \"Sorry, Todd, give me something.\"",
+      "belief": "She is standing in for the person who booked the call and does not own the decision. Educated: No. The gate was started at 02:57 (\"And I usually ask at this point, who else?\") and never finished; Camaron was never named or asked for; the call ran while she served two walk-ins and the recording ends at the counter.",
+      "educated": "No",
+      "did": "02:57 \"And I usually ask at this point, who else?\" (cut off by the video). 09:46 \"Are you guys looking to run ads?\" 17:03 \"No, no, don't apologize. We run at the speed of business around here. I get it, right?\"",
+      "fix": "**Probe (Script Stage 1):** \"Before we get into it — is there anyone else that needs to be on this call? Maybe a co-founder, a partner, anything like that?\" Then (Script, closer tip): if they name someone who isn't on the call, ask \"can they join now?\" If not, continue the demo and book the next call with Camaron on it. A stand-in who did not book the call has no entry in Brandon's Lines; it is in the Note to Brandon."
+    }
+  ],
+  "fathom_recording_id": 211388293
+}
