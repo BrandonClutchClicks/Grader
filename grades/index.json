@@ -1,6 +1,26 @@
 [
   {
     "rep": "Todd Cowie",
+    "owner": "Rob",
+    "shop": "Al's Auto, Wappingers Falls, NY",
+    "date": "2026-12-10",
+    "closed": false,
+    "id": "2026-12-10-todd-cowie-als-auto",
+    "problems": "4 of 6",
+    "fathom_recording_id": 211721195
+  },
+  {
+    "rep": "Carson Dantone (filling in for Todd Cowie)",
+    "owner": "Jake Bass",
+    "shop": "Western Auto Care and Radiator Specialties, Ogden, UT",
+    "date": "2026-12-10",
+    "closed": false,
+    "id": "2026-12-10-carson-dantone-western-auto-care",
+    "problems": "6 of 6",
+    "fathom_recording_id": 211721023
+  },
+  {
+    "rep": "Todd Cowie",
     "owner": "Allison Montes (for Camaron Smith)",
     "shop": "Camaron Smith's shop (name not on the recording)",
     "date": "2026-12-09",
