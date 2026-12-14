@@ -1,6 +1,26 @@
 [
   {
     "rep": "Todd Cowie",
+    "owner": "Stanley \"Stan\" McWilliams",
+    "shop": "Gator Collision, Humble (Atascocita), TX",
+    "date": "2026-12-14",
+    "closed": true,
+    "id": "2026-12-14-todd-cowie-gator-collision",
+    "problems": "5 of 6",
+    "fathom_recording_id": 212620146
+  },
+  {
+    "rep": "Todd Cowie",
+    "owner": "Darin Gonzalez",
+    "shop": "Collision Center of Miami-Dade, Miami (Cutler Bay), FL",
+    "date": "2026-12-14",
+    "closed": true,
+    "id": "2026-12-14-todd-cowie-collision-center-of-miami-dade",
+    "problems": "3 of 6",
+    "fathom_recording_id": 212584657
+  },
+  {
+    "rep": "Todd Cowie",
     "owner": "Rodrigo (GM; owner is his brother)",
     "shop": "R&C Auto & Collision, Sterling (Dulles Town Center), VA",
     "date": "2026-12-14",
