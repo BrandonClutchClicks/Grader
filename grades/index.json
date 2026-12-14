@@ -1,6 +1,16 @@
 [
   {
     "rep": "Todd Cowie",
+    "owner": "Rodrigo (GM; owner is his brother)",
+    "shop": "R&C Auto & Collision, Sterling (Dulles Town Center), VA",
+    "date": "2026-12-14",
+    "closed": false,
+    "id": "2026-12-14-todd-cowie-rc-auto-and-collision",
+    "problems": "5 of 6",
+    "fathom_recording_id": 212555231
+  },
+  {
+    "rep": "Todd Cowie",
     "owner": "Rob",
     "shop": "Al's Auto, Wappingers Falls, NY",
     "date": "2026-12-10",
