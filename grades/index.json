@@ -1,6 +1,16 @@
 [
   {
     "rep": "Todd Cowie",
+    "owner": "James \"Jim\" Reap",
+    "shop": "Shift Right Transmissions (Queen Creek Auto & Tire LLC), Queen Creek, AZ",
+    "date": "2026-12-16",
+    "closed": true,
+    "id": "2026-12-16-todd-cowie-shift-right-transmissions",
+    "problems": "2 of 6",
+    "fathom_recording_id": 213610901
+  },
+  {
+    "rep": "Todd Cowie",
     "owner": "Robert Villasenor",
     "shop": "Exclusive Motor Collective, San Antonio, TX",
     "date": "2026-12-16",
