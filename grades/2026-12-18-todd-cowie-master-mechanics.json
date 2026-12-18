@@ -1,0 +1,203 @@
+{
+  "rep": "Todd Cowie",
+  "owner": "Rocky Newell, Master Mechanics, PA (near Gettysburg). One mechanic right now, hiring a second (20:37, 37:43). Uses Mitchell; the website appointment request \"loads directly into Mitchell\" (11:24). Pays \"about $1,400 a month for whatever, for everything\" to a shop-management company that built his site \"maybe a couple months\" ago and is doing \"all the SEO and like hundreds of pages\" plus Facebook posts (10:09, 27:17, 27:05). Ran about $600 a month in Google spend, turned it off about two months ago because \"I couldn't keep up\" with one mechanic (11:24, 20:37, 51:00); \"probably eight out of 10\" of those calls were for work he doesn't do (10:41). Calls back \"within a minute,\" books \"9.8 times out of 10\" (13:11). Average ticket \"520 this month. Usually I'm in that 550 range\" (13:42). Revenue drops from \"$45,000, $47,000 in a month\" to \"like $27,000\" in December and doesn't recover until April (37:43). Gross margin \"about 54%\" (25:50). Doesn't give discounts (41:07); wants to rank in Gettysburg (48:33). Had not watched the video (00:22). Decision maker: \"No, just me\" (01:16). Rule: \"don't make decisions on the first day\" (52:02).",
+  "shop": "Master Mechanics, PA. General auto repair, one bay running. Website built by the current vendor a couple of months ago: request-an-appointment form into Mitchell, click-to-call and email at the top, no plate field (11:24–13:03). Google listing: 153 reviews (rep's count, 18:36), ranking at the top of a small local area with ads off (12:26, 51:13); not ranking in Harrisburg or Gettysburg (48:14–48:43). Few, old photos; description reads \"locally owned, operated\" with surrounding areas; services not listed individually (33:00–35:40). Competitors on screen: Lambert's, CNG Auto, Mike's Cars (organic in Gettysburg). Verified in ChatGPT (rep's finding, 28:28). Facebook posts going out via the vendor, views up, no messages (27:05).",
+  "date": "2026-12-18",
+  "closed": false,
+  "outcome": "Not closed. Rocky said \"I have one major rule in business. don't make decisions on the first day\" (52:02) and \"I need to do more research on what I'm getting now\" from his current vendor (45:54). Follow-up booked Tuesday, January 5 at 5:00 PM (54:02). Owner said 3 of 6 problems.",
+  "flag": "No card number or other customer personal data was read aloud. Nothing to redact.",
+  "why": "He came in for the texting and said so in his first sentence, and by the end he was comparing a $1,500-a-month stack of ads, SEO and a receptionist against the $1,400 he already pays a vendor whose work he can't describe. What he never heard was why a smart website exists versus the one he just had built, how many leads his hundreds of pages actually capture, and three numbers he could check in 30 days. The handoff note was not available to the grader.",
+  "three": [
+    {
+      "happened": "**08:35** His first question after the video: \"with that text back, it looks like it's having a conversation and getting the customer to send a picture of like their license plate and stuff like that. Is that correct?\" You said \"It is. Yes. Well, it's trainable. We would train it to ask the first couple of questions you'd like us to ask in your sales process,\" and at 09:33 he heard \"This is the stuff that comes with the 297\" before he'd given a single number.",
+      "say": "**Acknowledge (Brandon's line A):** \"Well Rocky, that's a great question. That's one of the key features as well as metrics we track every single month when using the smart website system.\" **Bridge (Brandon's line A):** \"You're probably curious why shops like yours have this setup versus a traditional website, right?\" Wait for the yes. **Educate (Script 3B, word for word):** \"Most operators we work with, the first thing they think about when bringing new business into their shop is they think they have to run paid ads. However, that's like going from second gear to fourth gear without starting at first gear. First gear is utilizing the freest and most valuable asset you have to your business, which is your Google My Business listing, and implementing a system in place to really maximize capturing the traffic from it and/or anywhere else you're doing marketing whether that be social media pages, etc. Does that make sense?\" Wait for the yes. \"The reason why people pay us $297 a month and we don't do contracts it's because we track three metrics every month so you can understand your Return On Investment: leads captured from the traffic you're already getting, how many missed calls we save you, and how many reviews we help you get month over month.\" **Then (Script 3C, because his question was about the texting):** \"So let me ask you, do you know how many leads you're capturing from your website right now?\" Stop. Then the Tareva demo.",
+      "why": "He told you in his first sentence that the texting is what brought him in; answering it with the bridge and the Tareva lead makes the whole call about the leads his new site isn't capturing, instead of the ads-and-SEO comparison it became."
+    },
+    {
+      "happened": "**19:38** \"Now, when it gets into, like, the SEO and, obviously, ads. Because, like, right now, when I was running the ads, I was only spending about, I think I only budgeted, like, 600 a month.\" You said \"you are sort of in third gear, so we can talk about third gear. This system is designed for guys that aren't really online savvy,\" built the ads calculator (20:42–25:49), and stacked \"$500 for your ad campaigns, $500 for the advanced SEO... the AI receptionist at $200 a month\" (32:00). He left to compare that to his $1,400.",
+      "say": "**Probe (Brandon's line C):** \"Okay cool. What if you turn off your ads? Would you know how many leads you're capturing from your site at the moment if you turned off all your ads?\" Stop. **Educate (Q&A, \"I want to expand my SEO\"):** \"I'm not going to sell you SEO yet, and here's why. Right now, when someone finds you and fills out your form, they sit there until you get back to them. Most of them are gone by then. So more traffic just means more people slipping through. Let's fix the leak first. Then every dollar you spend on SEO or ads actually turns into jobs.\" **If he wants the ads back on when the second mechanic starts (Brandon's line C):** our system works in synchronicity with that and actually helps his ads perform at a higher level, capturing more people and working them for him, turning every inquiry into a text conversation he picks up and closes.",
+      "why": "His ads are already off and he's booked with one mechanic; keeping the call at $297 against his form and his reviews, instead of $1,500 against his $1,400, is the only version of this call he can say yes to on the spot."
+    },
+    {
+      "happened": "**45:54** \"I need to do more research on what I'm getting now because I honestly couldn't tell you... I don't even know from six months ago what the heck I got given... what I'm paying for.\" You said \"So they haven't done the SEO on your site, right? You're not going to tell me that they have. Because you don't have 125 pages on your website right now. I can tell you that for sure,\" and he defended them (46:32).",
+      "say": "**Probe (Q&A, \"I've been burned by marketing companies\"):** \"Can I ask what they actually did? Not what they promised, what they did.\" Stop. **Acknowledge (Q&A):** \"Yeah. That's the pattern. Somebody sells you ads before your foundation is fixed, before you even have a system to catch the traffic you're paying for... And you never see a number you can check.\" **Educate (Q&A):** \"Here's how we're set up differently. No contract, so we have to earn it every month. No ads on the front end. And we track three numbers you can look at any time: leads captured from the traffic you're already getting, missed calls saved, and reviews earned. For reference, shops we work with that have 100 to 200 Google reviews are pulling 15 to 20 plus leads a month on the $297 program, organic only, no paid media. That's traffic you're already getting. You're just not catching it... I'm not asking you to trust me. I'm asking you to check the numbers in 30 days.\"",
+      "why": "He has 153 reviews and can't name one number his $1,400 produces; three numbers he can check in 30 days is the comparison he went home to do, and it ends with him starting at $297 instead of researching."
+    }
+  ],
+  "oneMore": "**52:02** \"I have one major rule in business. don't make decisions on the first day.\" You said \"I'm not going to make it for this day only, but as long as you commit to me that you're going to come back to me and talk to me one more time,\" and booked January 5. **Say this instead (Script, the downsell):** \"No worries. We get you started with the foundation at $297 today. Here's what I'll do — I'll mark your account so you're grandfathered in at this special. That means whenever you're ready, you tell your account manager and you still get the listing at $250 and the AI receptionist included on the 3-month billing cycle specifically built for your brand. It doesn't expire on you. So you get to see the system working first, reviews coming in, leads showing up in the app... You're not risking anything. You'll be in contact with my team every week anyway. Let's get you started at $297. Onboarding tomorrow — morning or evening?\" He'd already said the text widget is \"going to be good for sure. 100%\" at 26:35; $297 with the special held for him is a smaller decision than the $1,500 stack he went home to think about.",
+  "didWell": [
+    "**09:33** \"How is it going after the five-star review, just from your current customers that are visiting you?\" got \"Nope.\" A problem in his own word, inside the first minute of questions.",
+    "**33:00–35:40** Putting his listing on screen next to Lambert's and CNG Auto got \"Most of those are really old, and they've honestly been asking me to upload photos, and I just haven't been doing it,\" and on the description, \"it's kind of what I think I already had and gave them.\" The live listing is what got him to admit the gap."
+  ],
+  "followUp": "Booked Tuesday, January 5 at 5:00 PM. Open with the number he went home to find, not the price stack: \"Rocky, you were going to look at what the $1,400 is actually doing. Can I ask what they actually did? Not what they promised, what they did.\" Then: \"do you know how many leads you're capturing from your website right now?\" Then the three numbers, $297, the special as two things, \"Which one do you want to get started with?\", and the downsell if he stalls again.",
+  "counts": {
+    "problems": "3 of 6",
+    "beliefs": "0 of 13 (4 partly)",
+    "missed": "14"
+  },
+  "breakdownNote": "Problems owner said (3 of 6), Beliefs educated (0 of 13 spotted; 4 partly), Missed opportunities (14). Fathom's speaker labels are wrong on most segments (Todd's pitch is often labeled \"Rocky Newell\" and vice versa), so every line here is attributed by content. The setter's handoff note was not available, so whether Todd knew about the new site, the $1,400 vendor, or the paused ads walking in can't be judged; at 30:03 he said \"This call went in a really different direction than I'm used to,\" which reads as surprise.",
+  "stages": [
+    {
+      "stage": "1. Intro + Frame",
+      "happened": "Path set in Todd's words: \"we're going to watch a little video... have some questions, get them answered, and go from there. Fair enough?\" (00:27–00:32). Decision maker gated: \"Anyone else need to join us on the call? Partners?\" → \"No, just me.\" (01:16). Shop confirmed on screen: \"This is your Google listing, Master Mechanics in PA, right?\" → \"Yep\" (01:34). \"Is that the only shop you run\" not asked.",
+      "fix": "**Script Stage 1:** \"Pleasure to have you on. I know we're going to be talking about Master Mechanics. Is that the only shop you run, or do you run multiple?\" ... \"Most of the time people watch that video, they have a few questions about how the system works. We get those answered — and if everything makes sense, we get you going. Does that sound good?\""
+    },
+    {
+      "stage": "2. Video Check",
+      "happened": "\"did you get a chance to watch a video we sent over to you?\" → \"I've been busy all day, I just now got a chance to sit down.\" (00:22). Screen shared and the video played 01:40–08:22 before any question.",
+      "fix": "None needed."
+    },
+    {
+      "stage": "3. Product Value & Application",
+      "happened": "\"What questions come top of mind for you?\" (08:22). First question (the text-back) got \"it's trainable\"; \"the 297\" at 09:33 before any number; no bridge question; \"walking before we run\" (12:26) and \"How do our websites differ from average websites or traditional websites?\" (13:50) answered by Todd himself; the three metrics never said as one line. Metric 1: \"does this drop into an inbox somewhere?\" → Mitchell (11:24), email teach and backend demo (15:17–17:13), never \"do you know how many leads.\" Metric 2: \"if I call you and you don't answer, what happens?\" → calls back within a minute (13:11); \"There's a 10% that you're missing\" and $500 math on it (13:30–13:50). Metric 3: \"Nope\" at 09:33, taught eight minutes later (17:16) with \"this is more for guys that aren't running ads\" and \"keeps, we'll call it the crap, off your listing\" (18:36). Money: an ads calculator on $600 of spend (20:42–25:49); no $297 math on a leak.",
+      "fix": "**Script 3B, in order, before any feature or price:** \"Before I jump into that — I'm sure you're probably asking yourself, why do shops use a smart website system versus a traditional website, and how do they actually see a return on it? Is that a fair assumption, Rocky?\" Wait for the yes. First gear word for word. \"Does that make sense?\" Wait for the yes. Then \"The reason why people pay us $297 a month and we don't do contracts it's because we track three numbers every month so you can understand your ROI: leads captured from the traffic you're already getting, missed calls saved, reviews earned.\" Then Metric 1 (\"do you know how many leads you're capturing from your website right now?\"), Metric 2 (\"Do you guys ever get any missed calls?\"), Metric 3 (\"How are you getting reviews at the moment?\"), then the money on his $550 ticket, then the price."
+    },
+    {
+      "stage": "4. GMB Upsell",
+      "happened": "The findings ran 32:40–36:10 inside the price stack: photos (\"most of those are really old\"), services with CNG Auto on screen (34:48), the description (\"did they write this for you?\" 35:30). No winning-formula frame, no \"when did you last optimize,\" no map pack explanation; \"It's normally a one-time $500\" said during the findings (36:00). Live competitors on screen: Lambert's, CNG Auto, later Mike's Cars (48:43).",
+      "fix": "**Script Stage 4, at the top:** \"So that third metric I mentioned, reviews. Let's actually pull up your listing, because I noticed two or three things right off the bat that could help you rank higher... when was the last time you optimized this listing?\" Stop. \"But what did they actually do to optimize it? That's the biggest thing.\" **Brandon's line J, before any finding and again inside each one:** \"Well Rocky, there is a winning formula to get your listing set up the right way to increase your chances of ranking higher on the map pack, outside of us getting you reviews on our $297/month package. Do you know what the map pack is?\" Each finding opens with \"when it comes down to the winning formula...\" No price until the close."
+    },
+    {
+      "stage": "5. Transition",
+      "happened": "Never run. No 7–10 days, no four things, no \"morning or evening.\" The transition was \"So I don't know if any of that makes sense for you?\" (45:30) and \"So what are next steps for us?\" (45:49).",
+      "fix": "**Script Stage 5:** \"So it takes around 7 to 10 days to get everything set up. What it looks like working with us we schedule an onboarding call. On that onboarding call we need four things from you. do you have photos of your best work?... The 2nd thing we need is your customer database... The 3rd thing we need from you is a list of services... The 4th thing we are going need from you is we need a list of your service areas, for example I see you want Gettysburg... When would you be available for the onboarding call tomorrow, in the morning or the evening?\""
+    },
+    {
+      "stage": "6. Close",
+      "happened": "$297 said at 09:33, 13:50 and 19:20; the full stack at 32:00 ($297, $500 ads, $500 SEO, $200 receptionist); the receptionist demo at 30:03–32:00, twelve minutes before the close; \"we don't do contracts. I'm a month-to-month guy\" (43:09); the special as two things, $891 with the listing at $250 and the receptionist included (43:09). \"Which one\" never asked. He stalled at 52:02; no downsell; follow-up booked instead.",
+      "fix": "**Script Stage 6, all in one go, after the four things and the money math:** \"It's $297 a month for the smart website system. Everything you saw in the video, everything we talked about on this call. We do also offer the winning formula to go and rebuild your listing out the right way... That's $500 one time. Now, there's a reason guys stay with us for over a year and we don't do contracts... We're running a special right now. If you commit to a 3-month billing cycle up front two things happen...\" Play the clip. \"Which one do you want to get started with?\" Then the downsell when he stalls: \"We get you started with the foundation at $297 today... I'll mark your account so you're grandfathered in at this special.\""
+    }
+  ],
+  "scoreboard": [
+    {
+      "problem": "1. Doesn't know how many leads his website gets",
+      "said": "No",
+      "quote": "Never asked. **14:50** \"I'm guessing you're not getting a ton of emails from your site today. Is that fair to say?\" → \"I don't get very many.\" A leading question, and not his number.",
+      "fix": "**Probe (Script 3C):** \"The first is how many leads we're capturing from the traffic you're already getting. So let me ask you, do you know how many leads you're capturing from your website right now?\" Stop. **Educate (Script 3C):** \"And that's exactly why people use a smart website system as opposed to a traditional one. If you don't know your numbers you won't know how to scale. With our system you're going to be able to log into the backend on desktop and/or mobile. And track exactly how many leads you're capturing on a month-to-month basis.\""
+    },
+    {
+      "problem": "2. Form goes to an inbox / no automatic text-back",
+      "said": "No",
+      "quote": "**11:24** \"does this drop into an inbox somewhere?\" → \"If they request an appointment, it loads directly into Mitchell.\" You said \"Okay, so you're using the Mitchell, the appointment booking system in Mitchell\" and \"which is good\"; never asked whether anything texts the lead back. **12:15** \"the license plate's not required on there, which I kind of wish it was, to be honest, because right now, I mean, I could ask them to do it, I just haven't asked them.\" → \"I got you.\"",
+      "fix": "**Probe (Brandon's line I):** \"Does it text the lead back, and how many leads did it produce last month?\" Stop. **Educate (Brandon's line B):** \"Hey, this is exactly why people use this system, so that you don't have to text them back manually.\" **Then (Script 3C):** \"Any form fill or widget fill gets automatically texted. As opposed to hitting your traditional website and praying and waiting for a response. This is what the workflow looks like on the backend.\" Show the Tareva lead: \"In the meantime please send us photos of your vehicle and any details.\" That is the plate he wishes his form asked for."
+    },
+    {
+      "problem": "3. Misses calls",
+      "said": "No",
+      "quote": "**13:11** \"If you call me and if I can't answer, I call you back within a minute... at least 9.8 times out of 10, when I call someone back to answer, I answer the question and I either book the appointment or it was for something I don't do anyway.\" You said \"we'll be conservative. There's a one, there's a 10% that you're missing\" and ran \"we'll call 500 bucks... one or two a day, or, you know, even a week, $1,000 a week\" on it (13:50), then pitched the AI receptionist at 30:03.",
+      "fix": "**Probe (Brandon's line F):** \"Hey, what about after hours? Do you get any that slip through the cracks after hours, on the weekends?\" Stop. **Acknowledge (Brandon's line F):** \"Hey, look, man, that's awesome that you're on top of your phones. Those are our best partners.\" **Educate (Brandon's line F):** \"The reason why most shops have this missed call text-back feature set up is because the automotive industry is a high-volume-based business. If you miss a call, the person traditionally ends up calling the next competitor. This is just to help you if anything slips through the cracks.\" If he doesn't give it up: leave missed calls alone. No money math on it, no receptionist against it later."
+    },
+    {
+      "problem": "4. Average ticket (a number)",
+      "said": "Yes",
+      "quote": "**13:42** \"I'm only at about, well, 480, or no, I'm sorry, 520 this month. Usually I'm in that 550 range somewhere.\" Used as $500 on missed calls, which he'd just said he doesn't miss, and again in the ads calculator (25:16). Never on a leak.",
+      "fix": "**Educate (Script 3F, missed calls not important to him, before any price):** \"You mentioned earlier your average order value is around $500. Okay. Most shops range from $500 to $5,000+ plus depending on the job. Now, if all we did was help you land one to two extra customers a month just from the Missed Call Text-Back, the leads we capture from the smart website, or the reviews you're still 3-4x on a $297 investment. Does that make sense?\" Wait for the agreement. \"That's exactly why people stay with us month over month and we don't do contracts. It's very easy to understand your ROI when tracking these three metrics.\""
+    },
+    {
+      "problem": "5. No review process, or it's manual",
+      "said": "Yes",
+      "quote": "**09:33** \"How is it going after the five-star review, just from your current customers that are visiting you?\" → \"Nope.\" You said \"So great question. So what I'll do, I'll go through what's included in the 297, we'll look at how you make your dough back\" and taught it at 17:16 with \"this is more for guys that aren't running ads... You're going to rank at the top because you're running ads\" and \"Three and below are going to go to a private feedback form... or just not have them land at all... it kind of keeps, we'll call it the crap, off your listing\" (18:36).",
+      "fix": "**Educate at the stop (Script 3E):** \"Well one of the main reasons why guys use a smart website system is also our review system. Anyone that you have in your Mitchell, wherever you're storing your previous database, we take that list and we reactivate them to push them to leave a Google review and/or to send any special offers to bring them back into your shop. When it comes down to ranking higher on Google, do you know one of the key factors for ranking higher?\" Stop. \"Yes, correct. One of the things Google looks at is reviews. However Google doesn't care if you have 500 Google reviews. Google wants to see consistent reviews week over week.\" **Never (Brandon's line K)** \"keeps the crap off your listing\": \"We don't do any black-hat methods to remove bad reviews. We help you get more reviews to push a bad one down.\""
+    },
+    {
+      "problem": "6. Hasn't optimized his listing / doesn't know what was done",
+      "said": "Yes",
+      "quote": "**33:20** \"Most of those are really old, and they've honestly been asking me to upload photos, and I just haven't been doing it.\" **45:54** \"I honestly couldn't tell you... what I'm paying for.\" You said \"we can do it for you... we actually geotag the photos\" and, at 46:10, \"they haven't done the SEO on your site, right?\"",
+      "fix": "**Probe (Script Stage 4):** \"when was the last time you optimized this listing?\" Stop. \"But what did they actually do to optimize it? That's the biggest thing.\" **Educate (Script Stage 4, the realtor line):** \"There's a winning formula to building these listings out the right way. Think about selling a house you hire an agent. If you hire the wrong agent who doesn't have the formula to list it correctly, what happens? It sits. Google listings work exactly the same way.\" Then the three findings, each opening with \"when it comes down to the winning formula...\""
+    }
+  ],
+  "readOwner": [
+    {
+      "said": "**10:09** \"They're the ones that are currently that built my website, which I think that one's only been live for maybe a couple months... they're working on all the SEO and like hundreds of pages they're building that link to each particular category.\"",
+      "belief": "A website is a website, and my web guy handles the SEO. Educated: No. The rep agreed with the site three times and offered widgets on it.",
+      "educated": "No",
+      "did": "\"So they're doing advanced SEO for you. that's good\" (10:31); \"this site looks pretty decent. It's a lot more decent than the ones that I see on a daily basis\" (09:44); \"I'm not going to call yours a traditional one because it's pretty decent\" (13:50); \"if you're absolutely married to your website, is I can put my widgets on your website\" (25:50).",
+      "fix": "**Acknowledge and probe (Brandon's line D):** \"Okay cool, it's great that you have a website with hundreds of pages. With hundreds of pages right now, how much traffic are you actually capturing? How many leads are you actually capturing?\" Stop. **Educate (Brandon's line D):** smart versus traditional: a system that not only captures the leads but works them at a high level so none of it slips through the cracks. **Never:** conceding the site and offering widgets on it."
+    },
+    {
+      "said": "**10:41** \"Obviously, you can spend money on Google, which that gets people calling. But most of the time, I'm not kidding, probably eight out of 10 that I get that call here... Stuff that has nothing to do with what we do.\"",
+      "belief": "New business means paid Google spend. Educated: No. The rep agreed the ads were working (\"a good problem to have\") and never ran first gear.",
+      "educated": "No",
+      "did": "\"So you ran some ads and were doing pay-per-clicks... so you're running ads\" (11:07–11:16); \"So that's kind of a good problem to have\" (11:24); \"So if you're spending on ads, then okay\" (12:26).",
+      "fix": "**Educate (Q&A, \"So you guys do Google Ads?\"):** \"We run ads and have indepth SEO packages on the back end however we will never sell you on ads if you don't have your foundation set up. Most guys come to me thinking the first thing they have to do is run ads. That's like going from second gear to fourth gear without starting at first gear. If we sold you on ads, we'd be burning your money. First gear is your Google My Business listing and a website that actually turns the traffic into leads. Does that make sense?\" The eight-out-of-ten junk calls have no approved answer in project knowledge; noted for Brandon."
+    },
+    {
+      "said": "**20:37** \"I just turned them off because I need to turn them back on. I'm getting ready to hire another person. That's what happened. I just got down to one, and I didn't want too much coming in.\"",
+      "belief": "I'm booked; the system is about volume I can't take yet. Educated: No. The rep put $600 into the ads calculator instead.",
+      "educated": "No",
+      "did": "\"Got you. I got you. Okay, so $600 a month, we'll put as your ad spend\" (20:42).",
+      "fix": "**Educate (Brandon's line C, when he wants to keep spending on ads):** our system works in synchronicity with that and actually helps his ads perform at a higher level, capturing more people and working them for him, turning every inquiry into a text conversation he picks up and closes, rather than a spreadsheet he has to speed-to-lead himself. Then back to Metric 1: the leads from the traffic he already gets with the ads off."
+    },
+    {
+      "said": "**19:38** \"Now, when it gets into, like, the SEO and, obviously, ads. Because, like, right now, when I was running the ads, I was only spending about... 600 a month.\"",
+      "belief": "Growth means SEO and ads; the $297 is the beginner tier. Educated: No; the rep agreed with it in his own words.",
+      "educated": "No",
+      "did": "\"you are sort of in third gear, so we can talk about third gear. This system is designed for guys that aren't really online savvy and kind of don't know what they're doing\" (19:48); the ads calculator (20:42–25:49); \"$500 for your ad campaigns, $500 for the advanced SEO\" (32:00).",
+      "fix": "**Probe (Brandon's line C):** \"Okay cool. What if you turn off your ads? Would you know how many leads you're capturing from your site at the moment if you turned off all your ads?\" Stop. **Educate (Q&A, \"I want to expand my SEO\"):** \"I'm not going to sell you SEO yet, and here's why. Right now, when someone finds you and fills out your form, they sit there until you get back to them. Most of them are gone by then. So more traffic just means more people slipping through. Let's fix the leak first. Then every dollar you spend on SEO or ads actually turns into jobs.\""
+    },
+    {
+      "said": "**26:35** \"the widget that I guess they click for the texting back and forth is going to be good for sure. 100%, right?\"",
+      "belief": "He's telling you the value in his own words at minute 26: an early yes. Educated: No; the rep said \"100%\" and changed the subject to social media.",
+      "educated": "No",
+      "did": "\"100%, right? And then, so the other thing... are they doing your social marketing for you?\" (26:48).",
+      "fix": "**Move forward (Brandon's line L):** a yes is \"no questions.\" **Script Stage 4 transition:** \"So that third metric I mentioned, reviews. Let's actually pull up your listing, because I noticed two or three things right off the bat that could help you rank higher.\" Then the four things, then the close. Not social media, not the full meal deal."
+    },
+    {
+      "said": "**27:05** \"my Facebook views are going up... but I'm not, I haven't gotten any texts, any messages from Facebook... There's no way for me to actually, like, engage.\"",
+      "belief": "Views are the goal; social is traffic. He described traffic with zero capture in his own words. Educated: Partly; \"push them back to the website\" was said, but inside the SEO/social package.",
+      "educated": "Partly",
+      "did": "\"That's the thing. That's why, right? So, what we try to do with our social marketing is we get guys clicking where they can actually go and it directs them back to the website\" (27:17); later folded into the $500 SEO package (43:09).",
+      "fix": "**Educate (Q&A, \"Can I keep doing Facebook?\"):** \"Keep doing Facebook if it's working for you. Just send those people to your new website instead of the DMs, so nothing gets lost and you can see every lead in one place. And remember, anyone who sees your Facebook ad looks you up on Google before they call.\" Then back to Metric 1: that is traffic you're already getting and not capturing."
+    },
+    {
+      "said": "**27:17–28:01** \"Right now, I'm paying about $1,400 a month for whatever, for everything... And that's not including the $600 a month I would spend on an ad.\" **36:52** \"I know that the company I'm dealing with now is working. That's actually being done as we speak.\"",
+      "belief": "Marketing is a monthly package; compare packages on price. Educated: No. The rep matched the number instead of asking what it produces.",
+      "educated": "No",
+      "did": "\"So just to... find a document to show you apples to apples\" (28:11); \"Monthly, we're around the same price. So we're around $1,500\" (32:00).",
+      "fix": "**Educate (Q&A, \"How does the SEO work?\"):** \"We do offer a deeper SEO package on top of this. That's 150-plus pages, backlinks, ongoing work every month. But I'd never sell you that on the front end. Without the foundation, it's throwing money at a house with no frame. Get the base right first, see your numbers, then we talk about scaling if you want more.\" The $1,400 is his number for the money math at the close: one job a month at $550 on a $297 system, next to $1,400 he can't account for."
+    },
+    {
+      "said": "**37:43** \"$45,000, $47,000 in a month with one mechanic, down to, in December, dropping down to like $27,000. It's a drastic decrease... doesn't really pick up again until like April.\"",
+      "belief": "The slow season is weather; nothing to do about it but ads when the new guy starts. Educated: No. An $18,000-a-month gap, handed over unprompted, went unused.",
+      "educated": "No",
+      "did": "\"Okay, got you... honestly, for what you're doing, I actually think that you'd be golden on this system until you're ready to fire your ads back up\" (38:23).",
+      "fix": "No approved answer in project knowledge for a seasonal revenue drop. Closest script principle (Script 3E): his Mitchell database is the list; \"we take that list and we reactivate them to push them to leave a Google review and/or to send any special offers to bring them back into your shop.\" Noted for Brandon."
+    },
+    {
+      "said": "**39:30** \"trying to get my local people, my long-term customers that call here, if they got an AI thing, they probably wouldn't call me back.\"",
+      "belief": "An AI answering turns off his regulars. Educated: Partly; the answer was right, but the objection only existed because the receptionist was pitched at 30:03 to an owner who calls back within a minute.",
+      "educated": "Partly",
+      "did": "\"your existing customers have your shop number saved and they're going to call you. And if they call you on your existing number, my system doesn't intervene... What our system is designed for is acquiring new customers\" → \"Okay. that makes sense\" (39:40).",
+      "fix": "**Never before the close (Brandon's line M):** the receptionist, or pitched against phones he says he answers. If he asks, **Q&A (\"Does it answer calls?\"):** \"My honest recommendation is to first see how much lead flow is actually coming in, and then decide if you need a machine catching calls... What you do get at $297 is missed-call text-back, and that covers most of the gap.\" The receptionist belongs in the special at the close, as the second of two things."
+    },
+    {
+      "said": "**41:07** \"generally I don't like giving discounts on anything... The customers that came in for the $20 oil change didn't buy crap. They were there for the discount and they didn't come back.\"",
+      "belief": "Reactivation means discounting, and discounts bring the wrong customer. Educated: No; the rep agreed and improvised a quote-follow-up pitch that isn't an approved line.",
+      "educated": "No",
+      "did": "\"Those customers don't come back. No, you're right. And I agree with you. I agree with you. I don't want transactional business... if you've got guys that you had quoted on that didn't come back, we can light those guys back up\" (41:45).",
+      "fix": "No approved answer in project knowledge for an owner who won't discount. Closest script principle (Script 3E): the reactivation is \"to leave a Google review and/or to send any special offers\"; the review ask needs no discount, and the Q&A says \"the reactivation is one friendly text asking for a review.\" Noted for Brandon."
+    },
+    {
+      "said": "**49:30** \"someone else I talked to before them probably a year ago. You have to rank in your local market first, which might be true, probably, I guess.\"",
+      "belief": "Rank at home before you can rank anywhere else. Educated: Partly; the content (consistent reviews, services married to pages) is right, but it was delivered by arguing.",
+      "educated": "Partly",
+      "did": "\"Nope. Nope. Not really. Nope. What helps you rank is consistent reviews coming in, that your services on Google marry up to what it says on your website\" (49:42).",
+      "fix": "No approved answer in project knowledge for \"rank local first.\" Closest approved line (Q&A, \"Why service-area pages for towns where I have no shop?\"): \"It's not about giving them an option to drive there. It's about the guys in those areas searching 'auto repair near me' getting a chance to see your brand.\" Acknowledge, never \"Nope.\" Noted for Brandon."
+    },
+    {
+      "said": "**51:13** \"My area is tiny, though.\"",
+      "belief": "The problem is visibility; he needs to be seen in more places. Educated: No; the rep agreed with the diagnosis.",
+      "educated": "No",
+      "did": "\"I got you. So we want to expand the area for you. That's the one big part where I can see we can help you kind of immediately\" (51:19).",
+      "fix": "**Probe (Brandon's line E):** \"Do you know how much traffic you're getting from your Google listing? Or how many calls it's actually producing for you?\" Stop. **Acknowledge and educate (Brandon's line E):** say the count out loud: 153 reviews. A shop with that many reviews is already getting traffic to its listing. He's just not doing everything in his power to capture it. Then first gear, Metric 1, the listing."
+    },
+    {
+      "said": "**52:02** \"I have one major rule in business. don't make decisions on the first day.\" **52:37** \"I'm old school, so I'm a little more like, I pray about it, I go to church, I talk to people about stuff.\"",
+      "belief": "A first-day yes is a bad decision. Educated: No; the stall was accepted at once and the follow-up booked three weeks out.",
+      "educated": "No",
+      "did": "\"I'm not going to make it for this day only, but as long as you commit to me that you're going to come back to me and talk to me one more time\" (52:13); \"Fair, man. That's fair. I'm not going to be that guy\" (53:34).",
+      "fix": "**The downsell (Script Stage 6):** \"No worries. We get you started with the foundation at $297 today. Here's what I'll do — I'll mark your account so you're grandfathered in at this special. That means whenever you're ready, you tell your account manager and you still get the listing at $250 and the AI receptionist included on the 3-month billing cycle specifically built for your brand. It doesn't expire on you... You're not risking anything. You'll be in contact with my team every week anyway. Let's get you started at $297. Onboarding tomorrow — morning or evening?\" The first-day rule itself has no entry in Brandon's Lines; noted for Brandon."
+    }
+  ],
+  "fathom_recording_id": 214688269
+}

@@ -1,6 +1,16 @@
 [
   {
     "rep": "Todd Cowie",
+    "owner": "Rocky Newell",
+    "shop": "Master Mechanics, PA",
+    "date": "2026-12-18",
+    "closed": false,
+    "id": "2026-12-18-todd-cowie-master-mechanics",
+    "problems": "3 of 6",
+    "fathom_recording_id": 214688269
+  },
+  {
+    "rep": "Todd Cowie",
     "owner": "Carlos Vasquez",
     "shop": "SBJ Performance, Houston, TX",
     "date": "2026-12-17",
