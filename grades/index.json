@@ -1,6 +1,16 @@
 [
   {
     "rep": "Todd Cowie",
+    "owner": "Carlos Vasquez",
+    "shop": "SBJ Performance, Houston, TX",
+    "date": "2026-12-17",
+    "closed": false,
+    "id": "2026-12-17-todd-cowie-sbj-performance",
+    "problems": "3 of 6",
+    "fathom_recording_id": 214307357
+  },
+  {
+    "rep": "Todd Cowie",
     "owner": "Zain (International Auto Center)",
     "shop": "International Auto Center, Santa Clara, CA",
     "date": "2026-12-17",

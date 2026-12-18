@@ -1,0 +1,168 @@
+{
+  "rep": "Todd Cowie",
+  "owner": "Carlos Vasquez, SBJ Performance, Houston, TX. SBJ \"just took over a previous company that was closed. And that was BBS Auto. So back then, I was the manager of BBS Auto\" (13:31). Uses ShopMonkey (00:52, 10:52). Moving: \"right now we are in the transition to move into the new facility... next week. We're starting our renovation, our installation, you know, paint booth\" (27:38). Business \"kind of down\" the last month or two because the current facility is under construction (08:38); \"previous six to nine months ago, I will say somewhere between 5K with one employee\" in a normal week (08:38). Ran ads at BBS Auto: \"we were paying somewhere between $13 to $20 a day, so it was outrageous, and at the end of the week, it was not profitable\" (13:51). Paid a prior company for \"having our Google account optimized... What else? I don't remember\" (23:05), \"it was not profitable. So we just canceled\" (23:36), \"that's one of the things that got us skeptical about this kind of system\" (23:48). A team member wrote the listing description (19:06) and handles the Facebook link (20:05); posts \"kind of... once a month\" (20:33). Said \"I want to work with you\" at 27:38. Watched the video (00:28). Decision maker: \"No, not specifically\" anyone else (00:39). Connection was choppy throughout and he dropped at 31:34.",
+  "shop": "SBJ Performance, Houston, TX. Auto body / collision and general repair (service menu shows a $75 and a $125 item plus collision, per the rep at 08:15). Website has a Book Now flow and a contact form that lands in email (02:43–02:53); \"maybe one\" form in the last 30 days (03:07); no lead tracking (02:05). Google listing: 2 reviews, 5.0 rating (rep's count, 10:52); not on page one for \"auto body shop Houston\" (rep's finding, 14:40); competitors on screen: Caliber (sponsored), Uptown Automotive, David's Auto Collision, Santa Ana Body Shop. Few photos, services not listed, team-written description (14:40–19:17). Facebook page linked from the listing (19:17–20:17). Not verified on ChatGPT (rep's finding, 25:42).",
+  "date": "2026-12-17",
+  "closed": false,
+  "outcome": "Not closed on the recording. Carlos said \"I want to work with you, right?\" at 27:38 before he heard a price. The close ran $297 → four things → $500 (with ChatGPT verification added) → why guys stay → the $891 special as two things → the receptionist clip, and the line dropped during the clip: the recording ends at 31:34 with \"Carlos, where'd you go? Carlos, still here?\" No \"which one,\" no onboarding time, no follow-up on tape. Next step: call him back today. Owner said 3 of 6 problems.",
+  "flag": "No card number or other personal data was read aloud. Nothing to redact.",
+  "why": "He was sold at 27:38 and never got a date or a link. What he still needed when the line dropped was an onboarding time on the calendar and the checkout link in his texts, so the deal didn't hang on a clip finishing. Underneath that, he came in comparing us to ShopMonkey's add-on and never heard why a smart website exists versus the one he has; he heard $297 at minute five before any math, and the only math he heard was \"three of those electrical repair jobs\" to break even, which made $297 sound big instead of small. Nobody asked if he misses calls, how he gets his two reviews, or what the last vendor actually did to his listing, so three leaks he almost certainly has were never his words. The handoff note was not available to the grader.",
+  "three": [
+    {
+      "happened": "**00:52** \"currently we are using shopmonkey which they also offer quite a similar system right.\" You said \"well but it's different... it's a little bit different, so what I'm gonna do is go over the highest points of what we do,\" went straight to \"can you track the leads on your website today?\" (02:05), and said \"that's the first part of the 297 a month... 297 bucks no contract\" at about 05:00, before he'd given a single number.",
+      "say": "**Probe (Brandon's line I):** \"Does it text the lead back, and how many leads did it produce last month?\" Stop.\n**Acknowledge (Brandon's line A):** \"Well Carlos, that's a great question. That's one of the key features as well as metrics we track every single month when using the smart website system.\"\n**Bridge (Brandon's line A):** \"You're probably curious why shops like yours have this setup versus a traditional website, right?\" Wait for the yes.\n**Educate (Brandon's line C / Script 3B):** \"Most operators we talk to, the first thing they think about when getting new business into their shop is that they have to run paid ads. That's like going from second gear to fourth gear without starting at first gear. First gear is utilizing the freest, most valuable asset you have to your business, which is your Google My Business listing, and having a system in place to really capture that traffic and work that traffic at a high level.\" \"Does that make sense?\" Then \"The reason why people pay us $297 a month and we don't do contracts it's because we track three numbers every month so you can understand your ROI: leads captured from the traffic you're already getting, missed calls saved, reviews earned.\" **Then (Brandon's line I):** \"Our system is built to capture, not just look cool. A lot of guys have come to us from Mitchell 1 because their websites looked decent but weren't built to convert.\" Then Metric 1. No price until the math.",
+      "why": "He opened by telling you he thinks this is the thing ShopMonkey already sells him; two questions he can't answer about ShopMonkey's system, then the bridge, make the whole call about his numbers instead of a feature-by-feature comparison, and the $297 waits until it looks small."
+    },
+    {
+      "happened": "**27:38** \"right now we are in the transition to move into the new facility... next week. We're starting our renovation... this is a boost... I talked to my team already and we are getting excited... I want to work with you, right?\" You said \"And I don't do contracts... my proof's in the pudding... Let's just talk turkey\" (28:42–28:50) and went into $297, the four things, $500, the math and the special; \"morning or evening\" was never asked, and the line dropped during the receptionist clip at 31:34.",
+      "say": "**Lock the time first (Script Stage 5):** \"So it takes around 7 to 10 days to get everything set up. What it looks like working with us, we schedule an onboarding call. On that onboarding call we need four things from you: photos of your best work, your customer database, a list of services, and a list of your service areas. When would you be available for the onboarding call tomorrow, in the morning or the evening?\" Get the time. **Then (Script Stage 6, all in one go):** \"It's $297 a month for the smart website system. Everything you saw in the video, everything we talked about on this call. We do also offer the winning formula to go and rebuild your listing out the right way... That's $500 one time. Now, there's a reason guys stay with us for over a year and we don't do contracts... We're running a special right now. If you commit to a 3-month billing cycle up front two things happen. You get the winning formula... for half off, $250 instead of $500. Two, you get our AI receptionist included.\" Play the clip. \"Which one do you want to get started with?\"",
+      "why": "He'd already said yes, he's reopening next week, and his connection had dropped twice; a booked onboarding time and the checkout link in his hand before the clip means a dropped call is a formality, not a lost close."
+    },
+    {
+      "happened": "**08:38** asked for his average ticket, he answered \"On the week... previous six to nine months ago, I will say somewhere between 5K with one employee.\" You said \"Wow. Got you,\" then \"let's say there's a 5K out there, but let's even look at your book now... your $125 auto electric service... You missed this call? That's $125 on to the next guy\" (09:29–09:51), and the only ROI math came at **30:43**, after both prices: \"to get to your 297, even on the low end, I need to get you like three of those electrical repair jobs... one of those a week in order to break you even.\"",
+      "say": "**Probe (Script 3D):** \"If I were to ask you, for anyone that walks through your doors today, what would you say your average ticket size is?\" Stop; he gave you a week's revenue, not a ticket, so wait for the ticket. **Then (Script 3F, halving rule, before any price):** \"You mentioned earlier your average order value is around [his number]. Okay. Most shops range from $500 to $5,000+ plus depending on the job. Now, if all we did was help you land one to two extra customers a month just from the Missed Call Text-Back, the leads we capture from the smart website, or the reviews you're still 3-4x on a $297 investment. Does that make sense?\" Then: \"That's exactly why people stay with us month over month and we don't do contracts. It's very easy to understand your ROI when tracking these three metrics.\"",
+      "why": "A collision shop's ticket cut in half is still thousands; one job a month at his number makes $297 and $1,141 look tiny, while \"three electrical jobs a week to break even\" is the one piece of math on the call and it made the price sound like work."
+    }
+  ],
+  "oneMore": "**10:52** \"Three and below are going to go to a private feedback form, which allow you to make it right or just not have them land at all.\" **Say this instead (Brandon's line K):** \"It's not about guaranteeing a 5-star rating. We don't do any black-hat methods to remove bad reviews. We help you get more reviews to push a bad one down.\" Then: \"Google doesn't care if you have 500 Google reviews. Google wants to see consistent reviews week over week.\" He has two reviews and a prior vendor who \"optimized\" and delivered nothing; a line that sounds like filtering is the kind of thing a skeptic remembers later.",
+  "didWell": [
+    "**02:05–03:07** \"can you track the leads that are coming in on your website today?\" got \"No, I can't.\" \"Does this just drop into an email box somewhere?\" got \"Yes.\" \"How many of these did you get in the last 30 days?\" got \"Sheesh. I will say maybe one.\" Two problems and a number in his own words inside sixty seconds.",
+    "**25:50–27:38** Searching \"auto body shop Sherman Oaks\" live and showing Premium Collision Center at number two under the sponsored listings, \"here organically, not spending money with Google,\" got \"Wow,\" then \"So it is well worth it... I want to work with you.\" The proof on screen is what moved him."
+  ],
+  "followUp": "Nothing booked; the line dropped during the receptionist clip at 31:34. Call him back today and open where it broke, not at the top: \"Carlos, we got cut off right as Mary was answering the phone. Two options: $297 a month, or three months up front at $891 and you get the listing rebuilt for $250 instead of $500 plus the AI receptionist included. Which one do you want to get started with?\" Then the Script Stage 5 lock: \"When would you be available for the onboarding call tomorrow, in the morning or the evening?\" He reopens next week, so tie the 7–10 day build to the new facility opening.",
+  "counts": {
+    "problems": "3 of 6",
+    "beliefs": "0 of 4 (4 partly)",
+    "missed": "6"
+  },
+  "breakdownNote": "Problems owner said (3 of 6), Beliefs educated (0 of 4 spotted; all 4 partly), Missed opportunities (6). Fathom's speaker labels are wrong on most segments (Todd's pitch is often labeled \"Carlos Vasquez\" and vice versa), so every line here is attributed by content. The recording ends at 31:34 with Carlos dropped off during the receptionist clip; nothing after that is on tape. The setter's handoff note was not available, so whether Todd knew about ShopMonkey, the move, or the prior vendor walking in can't be judged.",
+  "stages": [
+    {
+      "stage": "1. Intro + Frame",
+      "happened": "\"Pleasure to have you on the call\" (00:00), video check (00:19), decision maker gated: \"is there anyone else that needs to join the call from a decision-making process?\" → \"No, not specifically\" (00:32–00:39). The path was set in Todd's words, not the script's: \"go over the highest points of what we do... show you how you make your money back and we go from there, is that fair enough\" (00:52). \"Is that the only shop you run\" not asked.",
+      "fix": "**Script Stage 1:** \"Pleasure to have you on. I know we're going to be talking about SBJ Performance. Is that the only shop you run, or do you run multiple?\" ... \"Most of the time people watch that video, they have a few questions about how the system works. We get those answered — and if everything makes sense, we get you going. Does that sound good?\""
+    },
+    {
+      "stage": "2. Video Check",
+      "happened": "\"Did you get a chance to watch the video we sent over to you?\" → \"Yes, I did\" (00:19–00:28). Confirmed; went to questions.",
+      "fix": "None needed."
+    },
+    {
+      "stage": "3. Product Value & Application",
+      "happened": "Questions asked (00:46). First answer was the ShopMonkey comparison and it got \"it's a little bit different\" plus a tour, not the acknowledge and bridge. No bridge question; first gear paraphrased (\"walk before we run,\" 04:13); $297 said at about 05:00 inside the teach; three metrics named after that. Metric 1 run well (02:05–07:41, demo and \"Absolutely\"). Metric 2: \"what happens if you don't answer?\" (07:45) but never \"do you ever get missed calls?\"; ticket asked, got weekly revenue (08:38), math run on the site's $125 (09:29). Metric 3: told \"You have two right now\" (10:52), never asked how he gets them; consistency taught (11:58). Money math only at 30:43, after both prices, as \"three electrical jobs... one a week to break even.\"",
+      "fix": "**Script 3B, in order, before any feature or price:** \"Before I jump into that — I'm sure you're probably asking yourself, why do shops use a smart website system versus a traditional website, and how do they actually see a return on it? Is that a fair assumption, Carlos?\" Wait for the yes. First gear word for word. \"Does that make sense?\" Wait for the yes. Then \"The reason why people pay us $297 a month and we don't do contracts it's because we track three numbers every month so you can understand your ROI: leads captured from the traffic you're already getting, missed calls saved, reviews earned.\" Then Metric 1, Metric 2 (\"Do you guys ever get any missed calls?\"), Metric 3 (\"How are you getting reviews at the moment?\"), then the money, then the price."
+    },
+    {
+      "stage": "4. GMB Upsell",
+      "happened": "\"having a winning Google listing is super important\" (14:40) was the only frame; the winning-formula line was never said and never repeated. \"When did you last optimize this listing?\" never asked. Map pack explained with live competitors (Caliber sponsored; Uptown Automotive, David's Auto Collision, Santa Ana Body Shop organic) and \"you're not on the first page\" (14:40). Three findings in order: photos/geotagging (17:26), services with a live competitor on screen (17:26), description with \"Did you write this or one of your team?\" (18:57). Then two extras: Facebook link and a Facebook funnel (19:17–22:32) and ChatGPT verification (24:16–25:50).",
+      "fix": "**Brandon's line J, before any finding and again inside each one:** \"Well Carlos, there is a winning formula to get your listing set up the right way to increase your chances of ranking higher on the map pack, outside of us getting you reviews on our $297/month package.\" \"Do you know what the map pack is?\" Each finding opens with \"when it comes down to the winning formula...\" **Script Stage 4, at the top:** \"When was the last time you optimized this listing?\" Stop. He'd have said the prior vendor; then \"But what did they actually do to optimize it? That's the biggest thing.\""
+    },
+    {
+      "stage": "5. Transition",
+      "happened": "Timeline and the four things were given, but inside the price presentation after \"Option number one is $297 a month\" (28:56–30:02): photos, customer database, services, service areas. \"Morning or evening\" was never asked, so no onboarding time existed when the line dropped.",
+      "fix": "**Script Stage 5, before the price:** \"...When would you be available for the onboarding call tomorrow, in the morning or the evening?\" Get the time, then present the close."
+    },
+    {
+      "stage": "6. Close",
+      "happened": "$297 (28:56), $500 one-time with ChatGPT verification folded in (30:07–30:22), \"why do guys stay with me month over month\" (30:27), the break-even math after both prices (30:43), the special as two things: $250 listing and the AI receptionist (31:18–31:34), clip played. The line dropped during the clip; \"which one\" never reached. $297 had already been said at 05:00 and 14:40.",
+      "fix": "**Script Stage 6:** the price is said once, here, all in one go, and the money math lands before it, never after. Then play the clip and \"Which one do you want to get started with?\" On the callback, open with \"which one.\""
+    }
+  ],
+  "scoreboard": [
+    {
+      "problem": "1. Doesn't know how many leads his website gets",
+      "said": "Yes",
+      "quote": "**02:05** \"can you track the leads that are coming in on your website today?\" → \"No, I can't.\"",
+      "fix": "Said in his words. The teach that followed was close to the script; keep it: **Script 3C:** \"And that's exactly why people use a smart website system as opposed to a traditional one. If you don't know your numbers you won't know how to scale.\""
+    },
+    {
+      "problem": "2. Form goes to an inbox / no automatic text-back",
+      "said": "Yes",
+      "quote": "**02:43–02:53** \"does this just drop into an email box somewhere?\" → \"Yes, and also the phone number.\" \"If I fill this in, you get a text or you get an email?\" → \"We get an [email].\" **03:07** \"how many of these did you get in the last 30 days?\" → \"Sheesh. I will say maybe one.\"",
+      "fix": "Said in his words, and the Tareva demo landed (\"That make sense? Absolutely,\" 07:41). The \"maybe one\" number was used only for the email teach; use it again at the money: **Script 3F:** \"if all we did was help you land one to two extra customers a month just from... the leads we capture from the smart website... you're still 3-4x on a $297 investment.\""
+    },
+    {
+      "problem": "3. Misses calls",
+      "said": "No",
+      "quote": "Never asked. **07:45** \"If I call your shop today, what happens if you don't answer?\" → **07:55** \"You'll find someone else.\" That is what a customer does, not whether he misses calls. The $125 math at 09:29 and the \"three electrical jobs\" math at 30:43 both ran on missed calls he never admitted.",
+      "fix": "**Probe (Script 3D):** \"Second metric we track on a month-to-month basis, and why guys stay with us month over month and we don't do contracts: we help them track how many missed calls we save them. Do you guys ever get any missed calls?\" Stop. **Educate (Script 3D):** \"Naturally, if you miss a call in a high-volume-based business like automotive, people need work done immediately. If you miss a call, naturally that person is just going to call the next business. Would you agree? With our missed call text-back feature, it prevents that lead from calling your competitor.\" If he says he doesn't miss them, **Brandon's line F:** \"Hey, what about after hours? Do you get any that slip through the cracks after hours, on the weekends?\""
+    },
+    {
+      "problem": "4. Average ticket (a number)",
+      "said": "No",
+      "quote": "**08:15** \"What's your average ticket? I looked on your site, you got like a 75 bucker, you got 125 bucker... what would you say your average is on the lower end in a normal week?\" → **08:38** \"On the week... previous six to nine months ago, I will say somewhere between 5K with one employee.\" That is a week's revenue, not a ticket. The math then used the site's $125 (09:29).",
+      "fix": "**Probe (Script 3D):** \"If I were to ask you, for anyone that walks through your doors today, what would you say your average ticket size is?\" Stop; if he gives a week, ask again for the ticket. **Educate (Script 3D):** \"Okay well, most shops range from 500 to 5,000+, depending on the job you got to do.\" Then the halving rule at the money: cut his number roughly in half and say out loud that you're being conservative. Never a number from his menu in place of his answer."
+    },
+    {
+      "problem": "5. No review process, or it's manual",
+      "said": "No",
+      "quote": "Never asked. **10:52** \"I'm going to help you get some Google reviews. You have two right now. You need more than two, that's for sure, right? ... What system are you using? You're using ShopMonkey?\" → \"Correct.\" He was told, not asked, and the filtering line followed: \"Three and below are going to go to a private feedback form... or just not have them land at all.\"",
+      "fix": "**Probe (Script 3E):** \"The third metric is how many reviews are we able to get month over month. How are you getting reviews at the moment?\" Stop. With two reviews he says \"we don't.\" **Educate (Script 3E):** \"Well one of the main reasons why guys use a smart website system is also our review system. Anyone that you have in your ShopMonkey, wherever you're storing your previous database, we take that list and we reactivate them to push them to leave a Google review.\" \"When it comes down to ranking higher on Google, do you know one of the key factors for ranking higher?\" Stop. **Never (Brandon's line K):** \"three and below... not land at all.\" Instead: \"We help you get more reviews to push a bad one down. Google wants to see consistent reviews week over week.\""
+    },
+    {
+      "problem": "6. Hasn't optimized his listing / doesn't know what was done",
+      "said": "Yes",
+      "quote": "Unprompted, at **23:05**: \"One of them was basically having our Google account optimized. What else? I don't remember. What was the name of it?... We can see that it wasn't done, right?\" You said \"It just wasn't done. So it didn't turn out\" (23:33) and \"I hear you. So let me show you an example\" (23:56), then Frost Finishes and ChatGPT.",
+      "fix": "**Missed opportunity:** \"having our Google account optimized... I don't remember\" at 23:05; you agreed it wasn't done and moved to proof. **Probe (Script Stage 4):** \"But what did they actually do to optimize it? That's the biggest thing.\" Stop. **Educate (Brandon's line J):** \"Well Carlos, there is a winning formula to get your listing set up the right way to increase your chances of ranking higher on the map pack, outside of us getting you reviews on our $297/month package.\" **Then (Script Stage 4, the realtor line):** \"Think about selling a house, you hire an agent. If you hire the wrong agent who doesn't have the formula to list it correctly, what happens? It sits. Google listings work exactly the same way.\""
+    }
+  ],
+  "readOwner": [
+    {
+      "said": "**00:52** \"currently we are using shopmonkey which they also offer quite a similar system right.\"",
+      "belief": "A website is a website; the shop software's add-on is the same thing. Educated: Partly. The demo later got \"very precise and easy setup\" (12:41), but the two questions were never asked and ShopMonkey's system was never closed out.",
+      "educated": "Partly",
+      "did": "\"well but it's different... it's a little bit different, so what I'm gonna do is go over the highest points of what we do\" (00:52), then the tour, with $297 at about 05:00.",
+      "fix": "**Probe (Brandon's line I):** \"Does it text the lead back, and how many leads did it produce last month?\" **Acknowledge (Brandon's line A):** \"Well Carlos, that's a great question. That's one of the key features as well as metrics we track every single month when using the smart website system.\" **Educate (Brandon's line I):** \"Our system is built to capture, not just look cool. A lot of guys have come to us from Mitchell 1 because their websites looked decent but weren't built to convert.\" Then the bridge and Metric 1."
+    },
+    {
+      "said": "**06:07** \"So what's it going to do?\" (as the request-estimate, click-to-call and text widget came on screen).",
+      "belief": "He is asking what the product is. Educated: Partly; he got the right demo (Tareva, the dancing line) and said \"Absolutely\" (07:41), but the why-shops-have-this frame never preceded it.",
+      "educated": "Partly",
+      "did": "\"it's going to land into a system that looks like this, which you and your team have access to 24-7-365... our system is going to text them immediately\" (06:08–06:43).",
+      "fix": "**Educate (Script 3C):** \"Any form fill or widget fill gets automatically texted. As opposed to hitting your traditional website and praying and waiting for a response. This is what the workflow looks like on the backend.\" Then the Tareva lead, then: \"Does that make sense? Can you see why shops have this set up?\""
+    },
+    {
+      "said": "**08:38** \"currently we are in a developed complex. So it's been kind of down... the facility where we were located, it's under construction... it went down.\"",
+      "belief": "Business is down because of the building, not the funnel. No entry in Brandon's Lines; noted for Brandon.",
+      "educated": "No",
+      "did": "\"Gotcha.\" \"Ah, gotcha.\" Accepted it and moved to the ticket.",
+      "fix": "No approved answer in project knowledge for a shop mid-construction or mid-move. Closest script principle (3C/3D): keep the stops; get the ticket and whether he misses calls regardless of this month's volume, because the system is built in the 7–10 days before the new facility opens."
+    },
+    {
+      "said": "**12:41** \"I think the system that you manage, it's very precise and easy setup, but very convenient, if that makes sense.\"",
+      "belief": "He is already telling you the value in his own words at minute 12: an early yes. Educated: Partly; the first-gear reframe followed and he agreed (\"Correct,\" 12:59), but it was never tied to the three numbers.",
+      "educated": "Partly",
+      "did": "\"100%. And we built this niche... If you ran ads right now... you can't convert the traffic at your website. Is that fair?\" → \"Correct.\" (12:59)",
+      "fix": "**Missed opportunity:** \"very precise and easy setup, but very convenient\" at 12:41; you said \"100%\" and talked about ads. **Educate (Script, the anchor line):** \"The reason why people pay us $297 a month and we don't do contracts it's because we track three numbers every month so you can understand your ROI: leads captured from the traffic you're already getting, missed calls saved, reviews earned.\" **Then (Brandon's line L):** an early yes is \"no questions\": run the metrics he hasn't been asked yet (missed calls, reviews) and the money before any price."
+    },
+    {
+      "said": "**13:31–13:51** \"SBJ just took over a previous company that was closed. And that was BBS Auto... we were in ads and all that, and we were paying somewhere between $13 to $20 a day, so it was outrageous, and at the end of the week, it was not profitable.\"",
+      "belief": "New business means paid ads (and he already learned they didn't pay). Educated: Partly. The capture reframe was given in Todd's words and he agreed; first gear was never said word for word and the $13–$20 a day was never used as a number.",
+      "educated": "Partly",
+      "did": "\"guys are clicking, they're going to your Google listing, they don't see a ton of reviews... they click on your website, they don't really have a way to engage with you, and they're just lost in the shuffle... with our system, we're going to grab them\" (13:51–14:40).",
+      "fix": "**Acknowledge and probe (Brandon's line C):** \"Okay cool. What if you turn off your ads? Would you know how many leads you're capturing from your site at the moment if you turned off all your ads?\" Stop. **Educate (Brandon's line C):** \"Most operators we talk to, the first thing they think about when getting new business into their shop is that they have to run paid ads. That's like going from second gear to fourth gear without starting at first gear. First gear is utilizing the freest, most valuable asset you have to your business, which is your Google My Business listing, and having a system in place to really capture that traffic and work that traffic at a high level.\" \"Does that make sense?\""
+    },
+    {
+      "said": "**19:06** \"I think one of my co-workers, my team, one part of my team, he kind of worked it out.\" (the listing description) and **20:05** \"one of my team members also was commenting about it. Basically, he's the one who's [handling it].\" (the Facebook link)",
+      "belief": "My guy did that; the listing is handled. Educated: Partly. \"There's actually a strategy to writing these descriptions\" was said, but \"what did they actually do\" and the winning-formula frame were not.",
+      "educated": "Partly",
+      "did": "\"which is pretty good. It's a decent description. But there's actually a strategy to writing these descriptions... that is something that we can help you with\" (19:17); then \"don't link it back to your Google listing\" and two minutes on a Facebook funnel (20:17–22:32).",
+      "fix": "**Probe (Script Stage 4):** \"But what did they actually do to optimize it? That's the biggest thing.\" **Educate (Script Stage 4, finding 3):** \"Most people write something super generic. Like 'this is my shop, we do great work in X area.' They don't realize there's a real strategy to writing this description to help you get the leads you're looking to get. So those are two to three things right off the bat that could increase your chances of ranking higher, outside of the reviews we help you get.\" The Facebook link and socials are not in the script or Brandon's Lines; bounce back to the close instead."
+    },
+    {
+      "said": "**22:35–23:48** \"there was another also company that they were kind of doing the same thing that y'all do. But it didn't turn out to be really well... it was not profitable. So we just canceled... that's one of the things that got us skeptical about this kind of system.\"",
+      "belief": "Marketing companies take the money and you never see what you got. Educated: Partly. \"So what were they doing for you?\" was the right probe; the answer was proof (Frost Finishes, Premium Collision ranking, 978 reviews) and \"I don't do contracts\" at 28:42, never the three numbers he can check.",
+      "educated": "Partly",
+      "did": "\"So what were they doing for you?\" (23:02), \"It just wasn't done. So it didn't turn out\" (23:33), \"Understand. I hear you. So let me show you an example\" (23:56), then Frost Finishes and the ChatGPT search.",
+      "fix": "**Probe (Q&A, \"I've been burned by marketing companies\"):** \"Can I ask what the last ones actually did? Not what they promised, what they did.\" **Acknowledge (Q&A):** \"Yeah. That's the pattern. Somebody sells you ads before your foundation is fixed... And you never see a number you can check.\" **Educate (Q&A):** \"Here's how we're set up differently. No contract, so we have to earn it every month. No ads on the front end. And we track three numbers you can look at any time: leads captured from the traffic you're already getting, missed calls saved, and reviews earned... I'm not asking you to trust me. I'm asking you to check the numbers in 30 days.\""
+    },
+    {
+      "said": "**27:38** \"we are in the transition to move into the new facility... next week. We're starting our renovation... this is a boost... I want to work with you, right?\"",
+      "belief": "He's ready, and he's buying for the reopening. Educated: Partly. Moving to the close was right; the onboarding time was never locked and the timeline was never tied to his opening.",
+      "educated": "Partly",
+      "did": "\"And I don't do contracts... my proof's in the pudding... Let's just talk turkey\" (28:42–28:50), then the full price presentation with the four things inside it; no \"morning or evening\"; line dropped at 31:34.",
+      "fix": "**Missed opportunity:** \"I want to work with you\" at 27:38; the close ran without a date. **Lock it (Script Stage 5):** \"So it takes around 7 to 10 days to get everything set up... When would you be available for the onboarding call tomorrow, in the morning or the evening?\" **Then (Script Stage 6):** $297, $500, why guys stay, the special as two things, the clip, \"Which one do you want to get started with?\""
+    }
+  ],
+  "fathom_recording_id": 214307357
+}
